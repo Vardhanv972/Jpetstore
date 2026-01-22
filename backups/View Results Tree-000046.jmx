@@ -1,0 +1,1953 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Test Plan">
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+    </TestPlan>
+    <hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group">
+        <intProp name="ThreadGroup.num_threads">1</intProp>
+        <intProp name="ThreadGroup.ramp_time">1</intProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
+          <stringProp name="LoopController.loops">1</stringProp>
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+        </elementProp>
+      </ThreadGroup>
+      <hashTree>
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="Transaction Controller">
+          <boolProp name="TransactionController.includeTimers">false</boolProp>
+        </TransactionController>
+        <hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Click_Launch/actions/Catalog.action-83">
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/actions/Catalog.action</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">navigate</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-User" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-User</stringProp>
+                  <stringProp name="Header.value">?1</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=0, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</stringProp>
+                </elementProp>
+                <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
+                  <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
+                  <stringProp name="Header.value">1</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">document</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Click_Signin/actions/Account.action-84">
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.path">/actions/Account.action</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="signonForm" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.name">signonForm</stringProp>
+                  <stringProp name="Argument.value"></stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                  <boolProp name="HTTPArgument.use_equals">true</boolProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">navigate</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com/actions/Catalog.action</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-User" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-User</stringProp>
+                  <stringProp name="Header.value">?1</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=0, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</stringProp>
+                </elementProp>
+                <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
+                  <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
+                  <stringProp name="Header.value">1</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">document</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Launch/pub/firefox/releases/147.0.1/update/mac/en-US/firefox-146.0.1-147.0.1.partial.mar-66">
+            <stringProp name="HTTPSampler.domain">download-installer.cdn.mozilla.net</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.path">/pub/firefox/releases/147.0.1/update/mac/en-US/firefox-146.0.1-147.0.1.partial.mar</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/9a4f596d-a6d0-46c9-baa7-ccb2f814f122-85">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/baseline/1/9a4f596d-a6d0-46c9-baa7-ccb2f814f122</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�n�8&#x10;~&#x17;&#x1;�Վ�òc�\�&#x1b;l��A���5%�&lt;�E�}g��N��JZ�i&#x1b;i��&#x19;}Kz�5{�&#x1d;L���8�%�m��&#x12;��{�Z��&quot;+&#x590;�m?�����2Ͳ�cV��,���N&lt;&apos;����j�?�&quot;��j&amp;��9�!!�^�%1?��&quot;s�&#x1d;Y��&#xb;xVC�z�PX�&#x17;y�.7U&#xe;ހ�&#x1a;�%�Ֆu������&#x4;&#x1f;%y�蝿�dK��:8�&#x8;�&#x7f;��&#x8;�X�%Ȏ��R@O=Ry&#x14;�Jo�p0&#x16;&#xe;�ʃy&#x4;!�ɛ&#x1e;Ί� n�{b&#x4;7�G�ˌ�&#x18;l�%p����&#xb;�;`�&#x0;�Z�!8	�&#x0;��~f��6&#xd;
+X�-z&lt;�	ݽ�W�gM��2�(+��h&#xd;
+&#x13;�R���Y&#x1;,xsPZC�M�4&#xc;vD�#��&#x1c;DD	&#x3;�2&#xb;\��&#x1a;&#xb;��&amp;��K�&#x18;��E	�9�G�����&#x10;?���}�Rƹ&#x7;&amp;LO�C�&#x7;�L&#x8;L��w6(&#x7f;��Q��_&#x2;V�x��cO�&#x18;&#x17;�L��&#x11;P�	�1@�;�q�W�?�(&#xf;&#xe;d&amp;ڣ�T�&#x2;.�vX�&#xe;{��ޚ�̚�e�&#x6;=����&quot;�g�&#x2;�IL}�&#x5;��d&#xe;��2a-�����^�B	&#xe;���1Z�m��4@�X�&#x16;�&#x2;~d�6&#x1e;z֠��bQ��&#x5;�{&#xd;S��L4r�IO&#x18;�֕syHͮp4ZԌ��h&#x1a;q�&apos;�&#x1d;��r&apos;���&quot;��&#x1a;t�@+�ۋ�5{���&#x19;&#xd;
+&#xc;�&#x7f;�Ƿ�̯�&#x15;�+&#x1;���&#x16;���oX�:��`�ʅ�܋&#x3;B&#x7f;g|,&#x14;&#x7;G�&#x1c;5��;g�_��&#x17;�&#x15;��&#xd;�&#x8;�P@XP�o�a&apos;���&#x17;�n�i�&#x1d;��n���a,&#x1;�݀U��&#x5;+&#x11;�� �&#x7f;��h�&#x1b;#м&#x1;&#x0;hG!`�&#xc;h&#x15;�3�&#x16;��9�&#x12;6�&#x7b3;���5^N�$��&amp;�N&#x0;��0�3�CM0&amp;&#x4;C���rF�$&gt;���AQ�&#xf;%K&amp;��T�`��0\&#x1b;D&#x11;/m;#T&#xc;�1��|�&#x1;:6�SܒZ��E�%;n�=�&#x10;�ZQ��&#x12;�#4h&#x1d;յ&#x12;&#x1;�S�}�&#x13;?t�&#x4;�w���kl�����������2�k$z�T�!Z�&#xe;�Ơ�&#x16;��=�t�l&quot;&#x1a;$}�}b�[&#xb;���&#x1e;�o�&#xe;u&#x12;&#x7;�8&#x15;]h&#x1a;&#x1c;&#x12;&#x14;���F��6��鯿�&#x17;X~3;4bjcN8�OnZX�&#x0;��N&#x1d;&#x14;���*�p=��qѧ�2,Uc}��Q�H�&#x19;�����q&#x0;&#x1;��U&#x1c;a�Я?&#x1b;_o��&#x8;&#x7;����q&gt;��N��uP&#x1a;W�d�N�@�����8|�o7Y&lt;*��Y��&#x7f;&gt;ƿ�����m�&amp;�&#x8;�Y�ј/�I5iȊzS�j&#xb;&lt;+6��d&#x1c;�͖��k�.&#xe;��zE�DC	c�ip�	J��W�¸=���7PR��uJ&#x1a;X��&gt;���&#x6;&#x7f;�j&#x1d;Y����b�GRܡz\��$�+&#x14;��	�&#x1b;���t�&#x7f;�&#x19;&#x19;&#x8;m:�)��!�Ͻ�&#xd;
+&#x1b;u&lt;�Ʃ�$&#x1f;��x�-�C񗓞~�&quot;y��&#x12;�(� �eT&#x17;&#x1c;�&#xb;�&#x1e;~�ə@��.�\.�0�Sn�ao��)&#x1e;a&lt;&#x4;&#x15;&#xf;&#x15;-&#x1b;Ư���&gt;��f-���A�&#x15;�U%&#xf;Po9�n��XoŶ����&#xf;2��z&#x1f;ϭ7��S&#xf;-�h��E;Ÿ�1&#x1b;$	y`8��&#x18;�&#x1a;C�ݨ�ۏ��5�&#x15;&apos;m��	�$� V��b&#x1f;Q�^|K&#x1a;�N�L+&#x11;�&apos;�e��]��P��%��ӪÈ�w&#x1;�Q����16U]����&#xd;�&amp;zbNE��&#x15;�S&quot;L�&#x1f;&#x16;����&#x14;{&#x13;��&#xd;
+�f|u�U��28�u2j|�&quot;0&#x2;&#x1c;�B�R&#xe;���$�Z�&#xf;��,�PV��ժ��a�ݷb�ʲ&#x15;��&lt;2֚̕��6�&#x6;1&#x7;wL@*�&#x6;SCƦ�g!���O&#x18;�&#x12;A�&#x7f;&#x12;^Է�&#x12;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:37 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/b63aa760-a132-4806-95fe-d85b22c74979-86" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/usage-reporting/1/b63aa760-a132-4806-95fe-d85b22c74979</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;�UPIn�0&#x10;���&#x19;#�0p�?,c&#x1a;b&#x5;l�eFш��$�v�du-]�7�@&#xd;
+�D��Р&#x13;$����QOP�6ĤBvj�P�&#x18;a&#x12;&#x13;�)� ��&#x4;m&apos;&#x14;�������&gt;&apos;띲CQ&#xd;0�&lt;&apos;t:&#x18;z]�����\�&#x0;3�&#x8;oh�Xg��.&#x10;b�),*�T���%2���j���E�DU&#x14;o�}��p���6�qY�&#x1d;rރ�&#x1b;���v&#x6;5&#x5;���&#xd;
+��F�&#x16;00I����Z0,�3&#x10;Vs�&#x10;��u��)&#xd;�-&#x1d;&#x5;��&#xb;,���&amp;Rb�3&#xd;
+&#x1c;�М�&#x1e;���&#x12;�=E&#x1f;�5B��M�n&#x1;�*m���J�|���{����3���8�:&#xc;P7�9¶m�ݯ�D�&#x1;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:41 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/0af01eed-74f9-4b73-b940-0162cfd12aff-87" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/baseline/1/0af01eed-74f9-4b73-b940-0162cfd12aff</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�n�8&#x10;�&#x17;&#x1;}j)�bɱ&#x1f;&#x17;�&#x7;�}6(����H�&#x17;;n�&#x7f;�&#x19;���4i��@&#x1c;���8s8s�&#x1f;�(U������Gbŷd�g��:j���A$ۤȊ�d9�7_�l���,K�,��U�2K�$B�E�&#x15;�j��i��ϢFP�&#x15;&#x8;R��Q���(&#xc;(+g1&#x4;ʘ��&#x11;���V�Ѿ�ޑV&#x1b;�h}&#x18;�9X����=1:,�bc�b{����C{��3&#x14;W�y��&#x1c;&#x1a;og��?�$\Z��&#x8;�OQ���&#x1d;H9ыA8s&#xe;�[iD�&#x1f;	&#x17;���H�����,w&#x17;&#x6;�ʁŅAD��&#x8;.&#x1d;��pB�ӭ���^��8C�Q�&#x18;�L���&#x1b;L&#x4;&#xb;�Ʋ&#x8;�ִ搉��N&#x12;,&#x10;��Q&#x2;E�~�jB�yy��7&#x1b;���f�+n���&#x1b;���L���&#xd;e�;�&#x11;&#xe;�e��W�;&#x1a;y�N��T\�&#x0;&#x12;�#(Ek��?&#x1b;��P&#x11;�YA&#xd;{�\�u&#x7;&#x15;녺j.2-&#x14;3��	NX/1�{&#x1;���r`J� ؞*i��G&#xf;��@&quot;�y0ߟ����$&#x1a;+��$_�d4z�3��3�5�A�;����`&#x19;�$��]�&#x1d;&#x19;i&apos;��&#x3;�&#xd;��&#x6;�&#xd;��&#x6;bt�`C9�^�&#x1d;���~��&#x10;���,&#x1d;F(�&#x1f;&#x1d;=&#x8;#&#x6;�&#x4;&amp;&#x14;m���}&#x8;)����&#x3;&amp;�M��2c^�VB��(C糣f�P�	���~1:8(s�P�r��|�f�8&#x11;G&#x1b;��C��&apos;/�.�U&#xe;��myoB~H��#&#x12;#w&#x13;&quot; ���K���&#x3;Eh&#x1f;I�o��X���������&#xe;c��a.&#xc;S�O&#x1c;�?)-��x&gt;�M�+����9�U��3a|��&#x7f;�_p&#x14;���)�И�u�BRa�/�&#x14;]�X&#x3;��+^�Ҋ3�4Z�&gt;��&#x3;r�&#x1e;&#x11;l�tݒ�6=�&#x13;��&#x2;&#x3;�&#x7;&#x1e;�&#x1;��&#x8;�&#x19;����^&#x2;h�a&#x2;�&#x7f;&#xf;M&#x5;w&#x0;�c�4�&#x1c;�&#xe;���-A�&#x19;��&#x17;&#xd;,�&#x16;h&#xd;6`�;P}�&#xd;
+&apos;�I����{�D���]��g�ND��e�&gt;�}@=NK�:�&#x18;&#x4;{&#xd;[r�&#xc;3�	&#xc;n�C��	\��p�{D/�&#xb;.�=�`�@ޡZ0&#x4;��&#x14;&#x1c;��&#xb;�5�&#x8;`��9���q�&#x1;ѧE���,�,Yܶ�+&#x7f;��z&#x18;�q�[�up&amp;0���ăs�&lt;��������B&#x6;�[&#x0;��Sƒ���=|�M@�+ޛe�,�&#x1b;&#x17;&#x2;�&#x1a;��&#x6;[�&#xe;N��&#x5;&#x7;��z�q&#x13;�~�=U_�4&#xc;�@&#x1e;���|&#x13;�Y~�5^�&#x0;央�&lt;-��4&gt;̊f]�jCXV��j�1Ҭ7���&#x11;u�6&#xf;�&#xd;
+ɽ�;@�&#xd;�2)Vi��-���&#xe;��&#x8;,�f9_�j��:�e�(&#xc;&#x1b;&#x16;�5�w�J�h �&#xc;����O��LW�&#x1e;gf$&#x17;��K�����SVu&#x8;&#xd;
+��M&#xd;&#xc;�$�I�vƫ&#x1d;r�(O�&#xd;
+H�|�&#xd;�.��f��&#x1d;9˿f�6�}&#xe;�ѯsF����&#x1;e�p&gt;@�SQ&#x15;&#xf;��O�_V8��&#x1;y�=6�mr:���6�2=$��@&apos;~Is�&#xb;�&#x1f;¦[a&#xc;�&amp;	Փl&#x2;&#x7;&#x1c;cAC&#x18;�&#x2;�N��q�Rh��&#x6;&#x1a;�&#x15;&amp;�&#x85;�&#xd;
+���&#x7f;�n��P)��G&#xd;
+H&#x85;�E�Ř�@��l|A�S&#x1c;�0E&#x7;�&#x12;�&gt;&#x8;���C�)˚�&#x15;��jUV�&#x6;t�h�VY��U�&#x7;�9a���M�@�SĀ��!&#x7;2�ehǽ�(;�3��[0�뚳u�&#x10;�W��*ђf��&#x2;�?�z�7�:�p&#x7f;�&#x11;��.&#x1c;�7��&#x3;&#xf;���Z���&apos;K�V(��&#x6;|�] ZX�K���ڤR&#x1d;i/�&#xe;�{��b&#x3;G��&#xd;
+l{&#x13;����&#xd;
+&#x1a;�i����o`d�8��*h�`*���&#x1c;CDQ*T&#x7;[@d��k!x��&#xe;�P@��&#x1f;&#x17;&#x1e;�D�&#x12;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:42 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/3e61fa05-5700-4bb0-8579-afab4e8c2bb5-88" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/usage-reporting/1/3e61fa05-5700-4bb0-8579-afab4e8c2bb5</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;�]PIn� &#x14;�&#xb;�&#x16;�ю��=&#x10;��.*&#x1;�!Q&#x15;��4J�.&#x10;��sE&apos;�њ��WT��ow�+t[&#xc;�u��&#x18;ʦ&#x1a;����0#``�`��&#x5;��`X�&#x7; ��t &#x6;���ߔ��.����&#x5;&#x16;Z�X&#x13;)��&#x18;&#x5;&#xe;d&#x1e;&#xe;&#x1c;��(�2~}��ۦ�b]�`�I��P&#xf;��#&apos;$u��l��#��#&#xf;��g�6��_HTTNG&#x1f;�ʨ�S�&#x15;��;â��/&#x19;u�����?��S{&#xf;��&#x11;&#x1c;�&#x4;m�)����%lRwC5�pI&#x10;�q�.A%�P|n�+�c&#x1d;���N�s�M�gPٚ�ڀU��3d{���bc�*&#x16;�&#x1a;v�&apos;L$����#&apos;h��&#x1f;�#`��&#x1;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:42 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/-89" enabled="true">
+            <stringProp name="HTTPSampler.domain">mozilla-ohttp.fastly-edge.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.path">/</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">�&#x0; &#x0;&#x1;&#x0;&#x1;�%�^���7��*�Sr�&#x5;�!��h��h�5&#xd;�g�&#x18;s�s�}د7&amp;�&#x1;�NdѼ&#x0;�r��&#x18;D&#x3;�$�s&#xd;
+&lt;��e�T�&#x7;ݝ���,`mu&#x8;&#xd;u�ί&#x2;�&#x12;z��cNZ&#x6;��)̗����vLkr&#xe;��}1�[��&#x5;�`���x�1��&#x7f;�&#xd;
+ �pTUQך�G���RB��[2�F�,����:�R�o�S&#x14;�(&#x11;?g�,��Z&#x10;�&#xd;
+&#x1f;�z{�t�&lt;�������&#x1d;�m��*k�&#x1c;J{���&#x13;�F�&gt;�b��+&#x1b;�&#x3;&apos;�i�&#xb;�&#x13;Rr�&#x15;��N�2�A&apos;&#x18;�oO�J0&#x7f;&#xc;����&#xc;�Ҹ8��(�[A��ZDW���&#x1f;ZbaW�c_!&#x10; &lt;�&#x1;&#x16;�&#x11;�&#x5;J�&#x1c;&#x15;�¤��c�&#x14;P����h&#x7f;&#x11;&#x17;#���&#x1b;&#xb;e:!!;&#x3;�&amp;ǎ�&#x17;-�p[7���g&#x1d;�&#x17;�&#x17;,@�o���Ŭ,w[[Ӹ1ja=Jk�&#x1;wh�����&#x16;�g3n�Y�ˮ���%C�}�ʃ���Ja&#x1;��&#x1c;��C&gt;T&#xb;gꎜ��&#x4;�&#xc;3&#x11;k��փ&#x16;]&#xd;��ʹ�ŀ�e��S�x��~&#x18;&#xe;L�qJ�(u&#xb;��U^��&#xe;I�U�&quot;�ŝ�&#x4;�6�V���4�	��J��&#x13;����&#xd;��&#x5;�&#x1b;fe�</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">message/ohttp-req</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/messaging-system/1/7a9261c7-3942-423e-8f50-595a6e07025b-90" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/messaging-system/1/7a9261c7-3942-423e-8f50-595a6e07025b</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��XYo�8&#x10;�/&#x2;���+�Gb��b�y���V��HJ&amp;B�,&#xf;;ޢ��3�&#x11;;q&#x1a;�&#x0;��&#x12;� g��f�&#x1f;����J]�l�#��{����/�&#xf;ԅm���6Y��+�&#x17;�X&#x7f;-�MQn��Y����f�g_2��%�bS�7����j� zo�&#x3;Q&#x1d;&lt;:���&#x5;c	��	�	���R)&quot;5��8�&#x4;��8���&#x1;5*G5ہ��&#x4;&#xd;h��d78���hq&#x1f;Z�U���ϟ_2�N���&#x1e;��&#x13;/&#x1b;&#xd;����$&#x18;�*�H&#x15;C0�&#x1c;&#x18;M�I&#x6;D&#x1f;{&#x1f;T&#xf;2�&#x8;�&amp;�I��Z�&#x12;LR+Im&#x1c;��08��&#x4;#�e&#x10;�0�&#x3;�X��D�x&#x14;���nz�i�}&#xb;�%�V�q&amp;�q�&#x1c;�S� � BC���&#x1c;�A�??�#�iN&#x1;f�v�{���#؄�&#x1d;D՝�X̉u�5�V0��@\Ź�a�&#x7f;1�5e�D�	76H��Z�he�&#x1d;&#x1c;�ΓF����Cm�ý�&#x11;,yA&#x1d;�]4�&#x18;�(A��&#xf;��L&#xb;M+P�W�&#x16;&#x1a;WS&#x15;�#�vF��)����8@�&#x3;X��&#x1c;�d��#�҉�ܓ���hI&#xd;��N&#x0;�(�&#x1f;&#x13;�&apos;	��&#x6;�8�k_��J,��`�	)6��d�S�&#xb;u1��^`�j�+e�&#x4;�p-�&#x19;�1h&#x4;8v�+��&#xe;@&gt;=��y�Bɽp��]t&#x1f;�C&#x1b;U�&#x16;P&#x5;%&#x8;�+�&#x7;Rc;,���E���:�&#xc;j�&#x3;�ܦ&#xd;
+&#x1c;��`t\�F����&#xd;
+b�h&#x3;�&#xf;S&#x12;�w&#x2;&#x16;��R)��`;��o�^@P=��&#x16;C&#x1a;m�w&#x89;�&#x4;�6С�&#xf;���O$pZ�&#x0;D�&#xd;
+&#x10;�V&#x4;w&lt;&#xb;��c��P;s���7�&#xc;&#x1b;�a&#x1f;&#x1d;&#x2;(�5ЄϏi��R7s�K����&#x13;�&#x17;ܲ�n/��g&#x14;q�0��#�`c�h���6&#x1;�&gt;&#x10;�M��&#x16;&#x4;&#xb;�sN8=�&#x3;2Z&#x1c;R�&#x1e; hSq&#xb;�&#x1b;Swm�#x��&apos;}����~I��&#x13;&#x14;��&#x1c;�U�E��_-&#xb;&#x18;�&#x6;?o�I�&#x3;��&#x1c;`&apos;&#x2;&#x1e;&#x8;���M&#x3;��l�&#x12;&#x1f;��)��Ǘ0&#x7f;Ae&quot;&#x1e;�&#x19;K&#x1b; �����7z����Ɔ�T�7b&#xd;
+��)LeQ`&#x18;&amp;�&#xe;&#x15;Lp&#x8;% �n�U��ʄ&#x1;&#xf;�&#x5;���&#x18;����v�䞂�n2!�|&#x5;�&#x6;~/&#xf;X�#Ԟ G�&#xd;
+E�c�=o�&#x1d;��I�u�{BV&#xf;&#x17;�~��&#x6;���!S��ܙH&#x16;:�WM�I/Z&#xe;1&lt;&apos;��&#x1d;�b,&#x11;T��mql#[��U�&#xd;
+&#x8;0[�fŬ&#x4;���-��B0��b&gt;&#xd;�Y�X��Yѯc��Ba���Ɖ&#x7;���&#x11;��-�0���o� ����Z�����ذ��&#x1f;��w�\�&quot;��&#x0;S��&amp;�S|^-`!il1&#x6;���U�W&#x5fc;�����9�������E=&#x8;�&#x1e;�/�&amp;6^mi&#x8;N���&#x1f;�{�&#x5;�O岼�a�S��&#x17;&#x1;�� �BFc�N^&#xb;�(�՛�E��&#xe;�ì�$̘ia��&lt;A�����4�A*$K	��M7����E&#x1b;���#��v&#x6;]���&#x8;&gt;&#xe;�&#x13;�&apos;�x&quot;����&#x3;&apos;���c/&#x1c;�&#xb;�i&#x5;d������n�����&amp;�&#x13; �^�tR���&#xc;��2V�o�%��&#xb;���&#x4;�&#x7;E�1J~Ѯl-�t�D&apos;�X�eyU��JT5Y�霬&#x17;ł�|�d�5�Dα&#x16;~&#x1;&#x1;��B7&#x11;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:44 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/5f4e4315-c720-4d34-be46-1df1aa223ade-91" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/baseline/1/5f4e4315-c720-4d34-be46-1df1aa223ade</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�r�8&#xc;~&#x17;��WK�N_?w�&#xd;���C���5%�&lt;츝��&#x2;�a9MZ%m&amp;�E�&#x4;&gt;&#x0;�&#x16;��k���ut�&#x16;Y�%:��O�uԸ����&#xe;Q�d&#x1b;��$�}N�C�=�i�$�Ǥ&lt;�I�)&#x12;&#x1d;&#x7f;��&lt;&#x14;�H�]�ͤFP�; ��ɋ@�^&#x18;`�E&#xb;(c�P�{&apos;uG&#x18;UJ{|���VXb���*݉�O�&#x18;��K#82W�v�&#x4;�&#x1d;�q(�Р�&#x19;���֣��l+?���&#x7f;G&#x17;���Np&#x94;D���CR����3i&#x5;;�N��A&#xd;ӝ&#x3;)�Tpa�N����ҁk�&#x13;Ꝯ�R�Q�����VJ&#x4;�&apos;G�P&#x10;3�7�&#x8;&#x12;&#x6;��&#x16;H����O�&#x16;�g&#x7;TN�Vgn�ֆ�&#x10;�Z?��⋤d&#x10;7ӽ?&#xc;&#x2;R�0&#x1;aP�	p�z�,�&#x1d;&apos;J�&#x10;&#x18;o&#x5;�5���3�R�(`����&#x1e;�j&#x5;5����F�&#x6;b�Dw�\%Z鮁������!K ��SJ&#x1a;����c�&#x1e;�q� �!~��&#x18;�&#x4;&#xd;�&#x13;�r�&#x1e;J�`�N�0�F��k�%�;�e�s�C��-��[�&#x1a;KF�&#xd;
+�&amp;�H:Y�����SI��\�&#x1d;�i#��mK��JCݷ��,jxƁ�����%{��&#x1f;&#x19;�YdA�#�Vx&#x7f;�_@�6�_%��!�)��2�}���}e&#x18;���&#x11;�&#x16;(a&#x17;�`/���|��N\��xe�6f�uXy�ߟ�Y�e�&#x11;�&#xd;ߓ&#x1a;��&#x11;&#x10;&#x1f;ʱ(��&#x6;D)�9&#x14;p&#xb;0&quot;	�&#x15;����&#x18;&#x7f;&#x11;����*;���x&#x19;&#x0;�&#x1d;r�Y1&gt;�x&#x13;�L0;6�{S&#x0;���?��fW&amp;]�P��m&#x6;�G�&#x1a;�&#x5;_&#x5;U!��&#x1c;��8n&#x8;�@�#9��f&#x7f;&#x3;(^�&#x10;��J�3���N&#xd;�&#xf;��&#xf;&#xd;
+q�&#x0;v�&#x2;w�V}i&#x1;�&#x11;di���&amp;ߖ)`���M��1d�&#x14;��	k�o&#x1a;(stk	�h�����&#x10;&#x8;��o�J�&#x17;X֙��&#x1a;�L7&amp;�%&apos;ٜ&#x14;���A�/�WkG�0�&apos;�[�=7�it76����8`�Y���B�|&#x10;6&lt;�+�&#x2;&#x2;{�?Law���u�0��D&#x6;}�,m{&#x8;��&#x1d;=&#xb;#Z���!���	�}q&#xd;
+���{��&amp;&#x16;����&#xf;�&gt;��l��?A��a�\&#x3;C��M&#x7;�&#x1a;&#xd;
+�i&#xd;�= �w&#xe;��:�&#xc;�&#x0;��N�a�@Z��&#x1e;���&#x1a;�&#x14;pE�p���*�a�J�&#x1c;�j�&#x1c;&#x5;��4�x�H���`�j#/�}dh`d�UH+�3/O�o��&#x0;�aY���y=8Z~&gt;V^*Xˢ�&amp;N�&#xc;Dj{��`C�EY&#x11;o�$&lt;�O&#x7f;S&#x3;F�&apos;��G�&lt;=��&#x5;qZ&#x0;m��9��&#x10;9��&#x4;���yS����&#x11;T�𓗛&#x8;gu&#xc;hX&#x1e;ȿ��Ը�uBalG��&#x14;&#x5;	G,YԺ�&amp;a�M?&apos;�!|&#x7f;&#xc;��0�Xw4���ø��0&#x15;���&#x14;&#x1d;4)ɪm��=aI�%�6a���&#x19;&#x11;U%6Y]�6&#x5;�n�9#!&apos;GLbP�&#x14;R&#xf;&#x4;|��l&#x7;��!��&#xd;
+���@�&#x94;���B-��xscɾ�c����&#x10;]��xX&#x7f;b�ۡL��$&#x1b;2&#xf;*D�`��0���&#x1e;��)�ⱂ&#xd;�&#xd;
+&#x13;&#x1d;`A�&#x2;�t�&#x1f;�	�6�&#x14;/��!����j�&#x5;6�&#x11;�_��&#x14;�&#x14;�������@j���}�oH^��&#x14;E^��&#x6;�]м.���e�&#x6;���V&#x7f;զ����bH��&amp;&#xf;�&#xd;�&#x2;�)&#x16;Ip:&#x16;]&#x3;�@G��-&#x6;��`g�Y�[&#x4;&#x8;�{Жb�L&#x18;c����ὅ&#x12;&#xd;e�x.�x�9�v�ٶ��HKF�RԤ�3���&#x1d;����ܦ&#x18;�&#x1f;d�hy&#xc;��&#x1b;D�jK+&#x10;Ï&#xb;� A�i&#x13;��B��G|y �&#x15;���&#x1d;���x��&#x1c;��&#x11;�Ƹlأ�&#x15;l�n|q3�&quot;&#x7;|�&#xf;4겒�&#x12;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:44 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/actions/Account.action-92" enabled="true">
+            <stringProp name="TestPlan.comments">Detected the start of a redirect chain</stringProp>
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/actions/Account.action</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="username" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.name">username</stringProp>
+                  <stringProp name="Argument.value">j2ee</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+                <elementProp name="password" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.name">password</stringProp>
+                  <stringProp name="Argument.value">j2ee</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+                <elementProp name="signon" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.name">signon</stringProp>
+                  <stringProp name="Argument.value">Login</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+                <elementProp name="_sourcePage" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">true</boolProp>
+                  <stringProp name="Argument.name">_sourcePage</stringProp>
+                  <stringProp name="Argument.value">BsQ1D6aWfi7k3qRRL4Aj9eifFuMY2OLcOfq714UWsiA85RW3zQ-cpFviE9-amQ0_z_N-T-QMyI3Ahgbe3OoX6dLICXvFPTjiPjrBV1oejsE=</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+                <elementProp name="__fp" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.name">__fp</stringProp>
+                  <stringProp name="Argument.value">HVUIt40CiWT6a0SvSBD_qvKE1Gi-rrVpkVQRQgrFSgFv3DBwP-yI79YyMoIC8u0o</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">navigate</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com/actions/Account.action?signonForm=</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Origin" elementType="Header">
+                  <stringProp name="Header.name">Origin</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-User" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-User</stringProp>
+                  <stringProp name="Header.value">?1</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=0, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</stringProp>
+                </elementProp>
+                <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
+                  <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
+                  <stringProp name="Header.value">1</stringProp>
+                </elementProp>
+                <elementProp name="Content-Type" elementType="Header">
+                  <stringProp name="Header.name">Content-Type</stringProp>
+                  <stringProp name="Header.value">application/x-www-form-urlencoded</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">document</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/messaging-system/1/4d7bf520-2df5-419e-8cb8-58cc430df2d7-93" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/messaging-system/1/4d7bf520-2df5-419e-8cb8-58cc430df2d7</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�n�8&#x10;�&#x17;&#x1;}j�,�i�����&#x5;��[&#x1;�&#x12;)�&#x8;%����&#x16;��=C]j&apos;n�x&#x3;�	L&#xe;g8�sf�oI���V��I6�&#x12;&apos;�&amp;�&lt;��!q�[�����&amp;Y��5K3��&gt;g�fu�)�E����b��ɇD��h�I�M�^&#x14;i�C���&#x16;��wd�W�g\��+Ӳ�km&#x2;-&#x8;+���Yӯ&#x1c;�߳�Q1+�&#x6;e��å�m��Qo%����h�[N���ѕZՔaR�|��!9�V��cA1&#x1e;�ix4o����I��ĸ6K�ly�%&#x1b;vB+[ڍ&#x17;tG賦U�F�g6*�z&#x8;γ!����&#x1b;c&#x15;����&#xc;�)�K_^&#x1d;�V&#x1e;��%�V&#x1f;S$�ȖY��o��y3Z�&gt;Z�6Ę&#x12;X�}*䃴G�3����&#x18;eSE&#xd;6&#x2;&#x5ec;�s_&#x1a;d&quot;�v�Ek&apos;&#x1;�~:�[�&#x7;0p�;�&#x14;�&#xb;G�Iml%Ye��H�tA{d�&#x15;L�Fy&#x16;�@S3S���%&#x6;&#x5;�V�J&#xd;
+�;�p��&#xe;z�1*#�&#x1b;86DWK1!�D�b����dԏ&#xc;h7&#x1;�gD:OK�-����\L-���Np�r��_&#x13;3/�&#x1d;B/��z&#xd;����I�L�� 6���&#x11;&apos;���&#x17;5�ف[�l&#x7f;�|&#x15;aLז�&#x1f;��hQ���̆P�&#x8;�&#x17;���D�\M���N&#x2;WM���o�y���5&#x2;��b�#�&#xf;˟�����&lt;��&apos;��X&#x15;&#x13;=�)&#x11;អ���&#x12;���W&#x11;5�&apos;f��P5&#x14;ـB�;�J��\Pz&#x7f;Y1�,&#xc;Pz�;�hKc{7z�&#x6;&#x6;�&#x1d;a�@�5�)4Ϊ��9���&amp;�5�&#xd;D&#x1;&#x8;�&#x7;&#xf;�j�&#x16;�&#xc;��N�2&#x1a;&#xf;������=��&#x1f;&#xb;�&#x1;��W7�]�Y��5/m3a0�q��L�&#x1;��`�&#x1c;�R+j���I�&#x18;�&#x4;�.�&lt;Hݩ]�&#x1;!NR�&#x18;]r&#x14;K�&#x1e;y&lt;�&#x5;D2&#x10;}&#x1a;��h��H��f�g�J�&#x11;�0&#x3;�s;ie�&#x1d;&#x18;�UZѹ��&amp;�W�&#x18;�F��Z���Չ&#x1a;Ͳ&#x1d;&#x6;&#x14;��j����&#x13;z+_&#x0;A9�&lt;͡u��P����^Z�&#x18;/GL`6&#x1a;���&lt;��%�%J�&apos;��&#xc;&gt;��?&#x1c;u3cg�&#x3;�/��n649`&#xb;Ⱦ��^�&#x3;��H&#x1b;@N�N^&#xd;D&#x18;&#x7;%&#x8;�&#x0;A�� /�y�&#x1e;��&#x13;�P�k&#x4;a�G&#x1a;�&#x4;;Ȳ���UN!j�t&#x15;&#x2;�6�͓�d�&#x1f;&#x16;�&#x1f;��4&lt;wR��&#xb;eY�1&#x1b;&apos;�&#x8;��8��։�m&#x19;�Ƴ,Y�&#x17;�b	��{��.�3���BC.�ZZ�)��&#x4;�_7��pX��͢2&#xd;v*�?&#x7;�`�ݲX~&#x4;��-�p�ӷ�dx5��/�S�0A!&#x19;&#x15;u^Hq��^%D���8&gt;�&#x7f;&gt;�E�n����&apos;/��&amp;�G+u�{?#���#&#x1d;��-&#x18;�E/�l�^��&#xc;�Ɲ,/W&#xb;��U|��[ &#x1;ߢ�-��t��&amp;��s�}Ƴ9�����8O8���&#x1d;�c�M&#xb;L��˚p�T����y�}̝�;z�#zV��&#x17;�V���oD��d&quot;�l�&#x17;&#x13;ľ$Um�$d&quot;&#x4;%.�UMG�Px۫^&#x15;�X��9[˲f�[���U�bK�&#x17;Uq�K�&#xd;
+R�p�vwQe���P�&#x1;��ѳ&#x7f;$��]&#x1b;��&#x7f;���}��uw���%9&lt;�q˓�&lt;���&#x13;O&#xd;
+&#x6;P�&#xf; ,Ix7&#x11;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:45 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/8a6ef79a-2caf-4a14-af1a-7f805cdcc041-95" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/usage-reporting/1/8a6ef79a-2caf-4a14-af1a-7f805cdcc041</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;�]Q[n� &#x10;�&#xb;�-&#x16;&#x18;��|�&#x1e;&#x8;㵋J�⑨�|���(i����&#x19;fv�JNP���&#x1c;�d�у	��f�@㲞`6�&#x17;=�xɐ�q6&gt;��Njuӓ��8;&#xf;zI��zG����v&#x0;&#xd;
+�bT�y�C&apos;[*�&#x3;��&#x13;�g�����*�&#x10;&#x3;�%��AH*��aJQ9�&#x1c;&#x4;��?&#x8;�&#x11;&amp;S��&#x13;&lt;c�.�S&#xd;z�𫖵�2E�xc�(�.������&#x13;ߦj ,(?A(��ŝA&#x17;g��&#x14;���&#x5;��i&#x12;�|�tq�?f}��]&#xc;��l��=0���~�&#x10;�#�&#x0;;������鞖���#T�B�\^�����%�4��B&#x6;&#x6;&#x1d;kA���}wd۶&#x1f;DZz~�&#x1;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:46 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/actions/Catalog.action-94" enabled="true">
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/actions/Catalog.action</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">navigate</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com/actions/Account.action?signonForm=</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-User" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-User</stringProp>
+                  <stringProp name="Header.value">?1</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=0, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</stringProp>
+                </elementProp>
+                <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
+                  <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
+                  <stringProp name="Header.value">1</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">document</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/39a47090-8d3b-4bcf-bf4c-c5f315ba5b8b-96" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/usage-reporting/1/39a47090-8d3b-4bcf-bf4c-c5f315ba5b8b</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;�mP[n� &#x10;�&#xb;�&#xd;&#x16;O;�w�0^��&#x4;,&#x1e;���w/N�$����vfvf��N��5	&#xd;WT��n&#x7f;�&#xb;4k&#xc;�u��&#x18;ʪv&#x4;i#;az��$���3�[��h�@X�iG&#xc;:��ߔ��&#x382;�c�&#x5;&#x16;Z�X&#x13;)�&#x18;&#x19;&#x5;&#xe;d�&#x1c;m&#x7;4�&#xc;ٞ�&#x19;c�1e&#x15;�W;VW1�$&amp;&#x12;S�F���.K��_�&quot;��j�iu�K�!&amp;&#x1b;|UR�6����;�|h��U4�&#x3;��&#x17;:&#x16;릻&apos;e�����A�&#x16;�x,����9����&#xf;F��E�:^�&#x7f;��db����&#xe;c&#x8;5�&#x7f;��I�ש1�K���Y�&#x4;�lB�y&#x1f;\�&#x1d;k�/Uu&#x2;��&#x12;��1����&#x7f;&#xc;m�=���|ք�ض�&#x1b;�8�&#x6;&#xb;&#x2;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:46 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/images/banner_dogs.gif-97" enabled="true">
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.path">/images/banner_dogs.gif</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com/actions/Catalog.action</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">image</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/messaging-system/1/d7ee4f42-ae63-4d02-8c00-eac2f53c7968-98" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/messaging-system/1/d7ee4f42-ae63-4d02-8c00-eac2f53c7968</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�n�8&#x10;�&#x17;&#x1;}j�+ɗ�~����&#x2;i���A��MD&#x12;U^�x��{�P�c�n�$&#x5;�8&#x12;�3��3g���t��mu[�d�%q�s���7�&#x12;��[�&#x1b;�l�&lt;�W�f��?��&amp;[o&#x16;�gi��M��y��KT+�����&#xc;�7��j��&#x5cf;�&#xf;��&#x10;m�c��&#x3;��4&#x1;��&apos;!�j%�&quot;k��&#x4;O9K&#x15;V��&#x1e;�K�z�D=�&#xd;
+^�ǎ�)�&#x1b;�%_��*cKE����F�B&#xd;3��T�F{&#xd;
+�c*2��N&#x1b;ϭ&#xd;
+�Y�ډ�V�Z~�&#xe;&#x12;b�!��R��=&#x12;�Q����&#x3;I����^&#xb;�՝�^�r&#x3;&#xf;u�St�T&#x1a;��}���&#x1d;&#x2;z&#x7f;&#x19;Qo�����q��f���^ �&#x7;�Js�7.�&#x1a;��&#x10;��ը&gt;ˡ&#x1;&#x1c;$��6-��w�CY&#x18;s�&#x8;{�hW���^1wrp����J+I��ц�&#x0;��&#x19;N�&#x3;�&#x1c;&#xd;&#x1e;�&#x10;&#x1b;�ʢ#t����&#xe;w����&#x0;:p��^��5&gt;�&#x1e;3U��Q*��&#x1a;r唰��T��&#x1;D�j&#x1f;wNR]&#x1b; �+���Բ&#x10;�&#x1d;&#x8;!_�3�Ys��&#x11;�&#x17;֤���&#x2;�&#x7f;h���&#x16;z�9&#xd;
+�D��z�&#x1e;&#x17;���X�|��Q��&#x6;�pz!��&#x1;�X��#�Z&#x1c;O�&#xc;LO-rR`Zu /&#xd;
+�&#x16;�S�y�g�j~��&#x0;�����2`�&#x14;VR�$*�](��ɩ&#x4;&#x1d;&#x19;sX	�9u&#x1e;�ϚV�&#x1f;&#x13;��z�N��۰!&#x1e;&#x7f;/|a`%�v�E�� ��8K�&#x1d;&#x7f;Qp&#x5f6;L,w�&#x12;��s����&#x1d;I�A&#x15;=�d�9�qcN4&#x3;W�6��I�����$�#Pb\���~��x0���&#x3;��7������p��]Kp�{Ѐ��&#xb;&#x1;&amp;&#xf;�#	�1W,&#x3;ѧ�ǭ&#x8;�&gt;�&amp;&#x3;סQ��/&#x18;(t���Ӄ�ܹqȲ&#xe;�&#x3;&#x11;.&#x3;�t�4�&#x3;�Hs({F&apos;�&#x14;Gs���^�&#x17;�	ĝءχ&#x6;&apos;&#x1c;�����&#x2;�cX&#xb;!wj�$p��y|VZ%1[E�`f�,Q���/�hc&lt;�5F�UD&#xd;���&apos;0�։�ǟ�yq��j�W#�&#x11;�a�|Y���f���~P&#x12;e?�x&#x11;�ۯ8b*&apos;��؁B��5��+,R���6�(�ծy�Lue�&#x12;R���:�&#xc;�2�R�&apos;�C�:Ͼ&#x1b;�X5&#x14;�	�|�x�IwV&#x18;�/RVN&#x4;�&#x0;g&#x6;�]���ZN�?&#x1b;N�&#x17;&#x7f;^�&#xd;�{�8�G�XL39)���&quot;$O��Ӆe��ݶ&#x8;�&#x6;D�&#x15;.|�&#x1c;*�ۂ�\l�I���f|&#x1;&#x14;]�e&#x8;����5�?�c&#x8;E�+y�&#x82;���b؀	��xt�/[@�,&#x1b;�G���s��|�Jx&#x10;�f&#x19;�r�߇x(&lt;�-,�G���h&gt;È�L���&amp;9&#x1c;&#xe;�~�����`	^&#x11;�&gt;X{�/��&#x18;���&#x7f;9��i&#xd;�&#x6;&#x8;&#xb;M��R�&#xd;
+�Ły~�&#x7;������&#x1e;�oR�9���4�ğ��w&#x12;�Q�6��p$�t���p���&#x1f;R�K�g�!&amp;�&#x1;&amp;Ďo���e3�$�&#x1d;�&#x12;�|J��~J�&#x3;OD�&#x17;j�9��&#x1f;�M���U���&#x18;&#x7f;�c/�X�e~S�i���&#x16;k1��&quot;[P.��r�&#x16;�J%+t8r�����]w&#x6;&#x2;&#x7f;~���~��s{���5��/�&#x1;�&#x1;3�c2&#x1b;��&#x15;y&#x14;&#x13;�8��%�P&#xd;
+�&#x0;Lp7�7&#x11;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:47 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/6e62fac6-7df5-4845-a212-a9c9be481197-99" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/baseline/1/6e62fac6-7df5-4845-a212-a9c9be481197</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�n�8&#x10;~&#x17;&#x1;��R���?&#x17;�&#x6;��mP$%s-�*&#xf;;n�w�&#x19;객:��&#x16;Hℜ�\�\�&#x16;&#xd;R�{�&#x1a;&#x1d;�EV|�viR|������E���$�H��,��滲�%U�$�Ǥ��I�)&#x12;�?&quot;-wE�+�8�^I��V+ ��ɓ@��A&#x18;`V&#x3a2;&#xd;
+&apos;i=�&#x15;&#x530;&#x3;1��wxQ&#x1b;��&#x1;8[��N�N(���3�P�s�&#x1;&#x15;Q�������OQ�L(cڃ$�f&#x13;#:PG�D$��ôrp����aB�&#x1e;�Ԋ0:�Ɍ�&#x12;&gt;��80ߡ��=4��~�X����~&#x0;&#x7f;��ѣ0��N����8�n}�U&#xd;��x&gt;�F&#x1b;�H#&#x1a;�|c�r�&#x91;��4���=��P����OK&#xe;�=t��n&#x14;�&#x7f;!�^i�dYM�у��� ��&#x1c;��S&#x19;�$��s&#x12;�4&#x18;�H��g��!�p&#x2;�){�&#x8;J&#x2;��jW�O*�&#x18;���&#x13;݅x+89��J&apos;,I�&#x1c;���&quot;&#x1d;�J:&#xd;�&#x15;�p�遼U���5�8�x%&#x14;�&#x6;[�&#x5;^1Zɯ!��GfzM0����@�&#x3;u�&#x6;)�m�&#xd;ix�FG�&#x1b;�3=\~&#x1;�G,���4�;azr�&#x1d;G\&#x11;���!&#x5;P�;&#x10;.����N0&#x17;&#x1d;�D�&#x13;&#x11;�G���9h7��T� �tC��t�O�&#x16;��k�!�#&#x8;�lcus4&#x18;�+&#x7;��b�&#x6;��&#x2;&#x5;�&#x1e;�&#x1c;&#x14;�^8s��@���I��%&#xb;��&#x11;�l$$	&#x1d;d&#x10;f&#x7;�,T NPԘ7Ӄ�X�&#x1b;H������&#xf;F��&#x13;�,&#x15;Tu2�A0&#x18;���&#x11;��y&#x1;-�0&#x1;��&#x3;S&#x10;)&#x10;�ѾN�С�B t��ᡴ�uҦ�$&#x12;&#x1d;5VplF&#x10;ǜpz���4�~i9���%���i�&#x15;_�O��&#x1f;to�9xʊE&#x7;&#x8;&#xf;d��,	�V�#�=�S�T����&#x17;|�S3�Gҟ��&#xd;
+6�USފ5��a�F#��nC�{��Q��u�7&#xd;a&#x13;�q&#x1e;���&#x3;���0��ߜ�0+k���ˣ%m��?��&#x7f;&#x10;�H&#x0;v�&quot;&#x18;�$�u=-�&#x12;��i��U�)S(Cs&#x14;���9{&amp;\�&#x8;�P�&#x11;&#x8;:&#x14;�us&#x1c;][q��&#xc;&#x10;K�:�|&#x7;&#x1;�0&#x5;v]h��&#x0;�+i��&#x17;&#x3;&#xb;�u�]�V�p���&#x0;ϒcO!�u�c&#x7f;��X{ɾN(�NP&#x8;l.P&gt;�&gt;+[&#x5;&#x1e;&#xc;`pZ�y�&gt;�&#x1c;��&lt;#&#x12;i���Wg�PV���9�7&#x1b;�5�&#x13;��Q,Dmv�#&#xc;�O�&#x17;F�5&#x1a;�:&#x1f;&quot;��K&#x1b;�[~��^vP&#x1e;����8�&apos;��&#x1e;�&#x1b;N��&amp;�M1I?&apos;�.|}&#xc;?�0�[�7^��a�HJ��&amp;9�F	IVor^n	K�&#xd;)6	#�fˈ�kQeM�T&#x15;�P�&#x3;n�e��&#x7f;�@�=4%&#x1b;&amp;�(+bXk�&#xe;�&#x1e;��D��5�k&lt;��2@ùaKa�M�t��m�Rw&#x3;�yY&#x5;Qp�75P^�&#x14;�[h�&#xc;�&#xc;\����&#xb;�&#x4;�L�q&#xf;q�}Т&#x11;�P�&#xb;&#x6;�&#x1e;&#x5;��釬̞`E���e�ÿ���|���vo��F����s&lt;n�1����@�$&#xb;i���@A�&#xd;&#x8;��oT�&#x1;&#x1c;xq��_&#x15;v�n6���Px�&#x8;���G&apos;���@j�&gt;��&lt;�H^��&#x14;E^��&#xd;
+b\м)���e�&#x6;�Ş^&#x7f;զ���Qc&#x8;�K��pNk�)߇R.��B�6�T&apos;�I��&#x11;T\/k&#x0;A&apos;���7�A�&quot;)p��&#x18;&#x7;q������M��Ċ&#x1c;8iz&#x19;�;�Rv����o!�o*�6uMDZ2R��!��A~�O���m�I�]?�1m��P���&#x14;VSp�jQ3oa&#x16;�s��&#x12;&#x17;&#xd;��&#x11;�����Wji�����&#x1d;Ǣc��[&#x11;�����],T&#xb;\&#x8;�x�W&#x10;�&#x7;�&#x1d;&#x1;x&#x15;&#x14;��&#x1;�^;ȗ&#x12;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:48 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/7960937e-4ee6-4a21-87c1-79b922bce705-100" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/usage-reporting/1/7960937e-4ee6-4a21-87c1-79b922bce705</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;�]�Kn� &#x14;E�´�&#x2;&#x3;v�q��0~��&#x4;,&gt;���{/V���&#x0;	q�y��&#x1d;] G�&#x13;&#x1a;�hV&#x19;���~/I-�&#x18;&#x1b;S��x�khD-i&#x5;&amp;&#x2;S�A��&#x8;�NH��3ĝ�b�%�&#xd;���&#x17;�Q:�+�l�wm�U�&#x14;�&#x3;�.6�&#x19;�*.�g&#x1;4&#x1a;�&#x12;Ts)v&gt;�k&#xc;�:��&#x1b;Ҍ&#xd;�p��&#x3;�+�aE��|j)0 s&#x7f;f��\b(�WZ�\&#xf;��&#x15;&#x4;sf&#xc;&#x1e;:�bޝ��&#x1d;�=��~�&#x6;�c�P�@�*ެ&#x7f;�&#xf;I^!&amp;&#x1b;�&#x1e;&#x12;o���4��r�iu�珉��i�K&#x7f;)��U5B�(�K�|�b*�&#x8f;韉��S�n~�&#x12;mi_&#xf;&#x13;&#x1d;ڶ�&#x17;�&#x7;j7�&#x1;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:49 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/1ff22521-31e5-4043-af42-1de7bfb20644-101" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/baseline/1/1ff22521-31e5-4043-af42-1de7bfb20644</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��X�n�8&#x10;~&#x17;&#x1;��R�aٱ&#x7f;.�&#xd;��۠HJ�&quot;U&#x1e;vܢ�3�&#x11;;͡�-�&#x6;�&#x1c;�㛫?�^�v/uc�ݏĉo�.ϲ/�������HvI�&#x15;k��$/��]����4˲�Y�+��K&quot;4&#x7f;��ڭJ�N7���j&#x5;uF&#x3;#e^�&#x4;&#xd;
+?�&#x82;��&#xe;M��&#x1d;�z%H�==&#xd;
++:�&#x5;3�&#x3;&#xb;&#x11;����T�&#x3;hB�5*��&quot;�_z4Fˮ&#xe;�&#x0;Q����?�$9a4~&quot;Q�&#xf;T&#x11;v��6��ж�yi4�`�G�&#x8;%��ĝ�g&#x7;�&#x15;���Y�&#x1d;o�,3��Γ�{�&#x18;K&#x1a;iEc&#x1e;�l��V(&#x8;�xǎ�}�۔1&#x13;�zn�&#x18;�)RhKm̱���H�L&#xd;1{��e&#xf;jq���W&#xf;&#x19;�ʋ&lt;_��*&apos;�L&#x1e;�蟄&#x17;i�yC���StƑ�l&#xf;&#xd;
+~�U&lt;�w&#x2;X/{*h�H�	�e&#xc;��&#xd;s�8&#x7;Gz�&#x17;��(U�6�F�)�yY�&#xf;�t&#x11;��r(&#x1a;N�&#x1b;e�w�N&#x18;�@4�l��x&#xd;��^&#x10;�m,&#x13;�Y&#x5;��&#x10;���&#x10;/%;	�����@&#x10;�&#x17;&#x13;4*X�&#x1a;��&#x1e;�&apos;LI�� �&#x8;��TM�&#x11;\����u�ǿy$c�&#x1c;�~��&lt;Iq�n�i&#xd;�p�&#x4;-4Rc��&#x5;�Y���&#x8;���pP�&gt;�bkM�g&quot;9&#x1b;��YrA�&amp;⑩�ѽp&#xb;����&#x1e;U&#x6;4ya;r0��T`&#x13;8���&#xf;�&#xb;w���y�&#xb;&#x5;Sþ�M�_7�e�&#x1d;cj�&apos;&#x2;��k&#x7f;��u&#x0;^�㪷������_0$JO�&#xb;#�3�&#x1b;��A&#x1c;g)�kOc&#x8;ߛN�^&#x19;�&#xf;U*8�dl.4x4TMC`&#x0;g�:��R�&#x1e;TD&#xd;��o&#xe;�+��U7g�8�&gt;��\�B��&#xc;�[8J���Ep�7&#x8;�&#xf;&#x1b;&#xf;�:hHN��ȡ�zc�&#x1f;��&#xd;ރ���W�&#x1;��^M���C�&#xb;Y&lt;&#x18;&apos;�(�P&#xc;�)�RsI&#x17;�&#x16;&#xb;A4�0&#x18;�&#x0;[&#xd;�&#x7;+��)&#xf;&#x7f;f���&amp;�&#x15;�&#x2;H�&#xb;�&#xe;N&#x3a2;&#x1e;�n�*��:3�&#x13;#�&#xc;&#x4;�و���&#x17;˞��&#x4;s&#x15;r�ak%�&#x14;&#x6;�!��&#x17;}�PW&#x1e;�E�;&gt;,3��&#x5;&#x16;����5q��	�8����7b�&#xd;&#x6;��8��y&#x13;#&#x1f;ZҨ���;C&#x7;�d&#x1c;h�;�7��T&#x13;5�X�]o&#x4;&gt;�K9A-{9��1-�E	�$�������2&#x14;WS&#x17;k&#x1a;{&#x2;�&#x1a;��&#x7f;�&#x6;�C�H&#x1c;w�6�g&#x14;��$�^�&gt;���R���&#xc;����}&#x1d;�&#x2;ۓ�:��&quot;y��/��ޔ��&#x12;�&#x15;&#x1b;��d�ԛ-#��źh��&#xd;
+�5f&#x1;J�a���&#x11;?�WH�����x��OY��h�&#x1e;&#x1c;tq)J�U�N�Q&#x4;���v~E�W@M�&#x4;7&#x12;�&#xb;q�$��&#x13;������&quot;&#x18;�qU�B!��9&#x17;{��{&#x1b;�&#x1e;���&#x1c;�U���go�t���M�7r�&#x7f;Ͳ]��9���xo%̀q�cp	Sh� ����&#x7;8g&gt;&#x15;&#x7f;9���6&#x19;�&#xb;��5z&#x7;�2t��FXK1��&#x4;ܞw��|N&#x7;4��t�6&#x3;ٓ,b&quot;&#xe;_a&#x7;x@&#xf;&#x10;6&#x15;��*E���&#xe;g?;&#x2;w�WP�&#x11;�J��]�&#x19;&#xb;�u��͚�M]&#x13;�W��*ѐz�`/�&#x1f;�z˷�&amp;ǘ��cܐ�q���*�n�#ݢe���)@`�񠉋��&quot;��p�B^�&#x13;�t���&#x1f;����vp&#x2;�M�&#x1f; &#x13;y[&#x14;�ќB�&#x0;&#x5;�&#x6;�UbG���|���&#x13;4�q�&#x7f;�#P�Z8&#x3;:�&#x1b;W�&#x1c;&#x5;r��!ߖ嚔&#x15;��jUV�a&#xd;嶢eSeيVE&#x1e;&#x5;f4t滱��&#x1a;&quot;��W&#x10;&#x18;�&#x0;&#x8;&#x19;�J}�J�=�#�D��&#x1e;��&#x10;�`G����(&#x11;�Mq&#xf;w{&#x17;j�����FQ��?�&#x3;ꇾc�&#x12;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:49 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/7573409c-f617-4aab-b9ea-504557b39a08-102" enabled="true">
+            <stringProp name="HTTPSampler.domain">incoming.telemetry.mozilla.org</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">utf-8</stringProp>
+            <stringProp name="HTTPSampler.path">/submit/firefox-desktop/usage-reporting/1/7573409c-f617-4aab-b9ea-504557b39a08</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">POST</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.value">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;�]�[n� &#x14;D��o��ӎ��} ��]T&#x2;&#x16;�DU�&#x17;�Q��&#x3;	qf.s�.��5	&#xd;w4�&#xc;�^`���&#x17;hf&#x1b;SV�x�34 F��Db�߈&#x1c;8A�	�b�ò�0[&#x7;j���j&apos;H&#x1b;�	�&#x3;&#x6;&amp;	&#x16;|�q�&#xd;
+�E{&#x6;�ZN;b����i8��,(&gt;�\`�u�5�&#x12;��Q�@����&#x8;c&#x8;&#xe;�?Rؤ&amp;�uqY�1�&#x12;D4��%�b&#x13;����&#x1d;=X&#x3;~��&#xb;��h��&#x15;T�泖ª&gt;Ղ�r����b���2���e�\b�L6�N&#x7f;�+�dC͆�h&#x1b;�Ч*�&#x17;�DS�&#xb;�o�:ެ�3�|h��U&#x18;����I�&#x7f;5�Xr���ޣ&#x1;�m�7R&quot;[��&#x1;&#x0;&#x0;</stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="date" elementType="Header">
+                  <stringProp name="Header.name">date</stringProp>
+                  <stringProp name="Header.value">Thu, 22 Jan 2026 06:28:50 GMT</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">no-cors</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">none</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="content-encoding" elementType="Header">
+                  <stringProp name="Header.name">content-encoding</stringProp>
+                  <stringProp name="Header.value">gzip</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=4</stringProp>
+                </elementProp>
+                <elementProp name="Pragma" elementType="Header">
+                  <stringProp name="Header.name">Pragma</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">*/*</stringProp>
+                </elementProp>
+                <elementProp name="x-telemetry-agent" elementType="Header">
+                  <stringProp name="Header.name">x-telemetry-agent</stringProp>
+                  <stringProp name="Header.value">Glean/66.1.2 (Rust on Darwin)</stringProp>
+                </elementProp>
+                <elementProp name="content-type" elementType="Header">
+                  <stringProp name="Header.name">content-type</stringProp>
+                  <stringProp name="Header.value">application/json; charset=utf-8</stringProp>
+                </elementProp>
+                <elementProp name="Cache-Control" elementType="Header">
+                  <stringProp name="Header.name">Cache-Control</stringProp>
+                  <stringProp name="Header.value">no-cache</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">empty</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Signout/actions/Account.action-103" enabled="true">
+            <stringProp name="TestPlan.comments">Detected the start of a redirect chain</stringProp>
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/actions/Account.action</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments">
+                <elementProp name="signoff" elementType="HTTPArgument">
+                  <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                  <stringProp name="Argument.name">signoff</stringProp>
+                  <stringProp name="Argument.value"></stringProp>
+                  <stringProp name="Argument.metadata">=</stringProp>
+                </elementProp>
+              </collectionProp>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">navigate</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com/actions/Catalog.action</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-User" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-User</stringProp>
+                  <stringProp name="Header.value">?1</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=0, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</stringProp>
+                </elementProp>
+                <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
+                  <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
+                  <stringProp name="Header.value">1</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">document</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+          <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Signout/actions/Catalog.action-104" enabled="true">
+            <stringProp name="HTTPSampler.domain">petstore.octoperf.com</stringProp>
+            <stringProp name="HTTPSampler.port">443</stringProp>
+            <stringProp name="HTTPSampler.protocol">https</stringProp>
+            <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+            <stringProp name="HTTPSampler.path">/actions/Catalog.action</stringProp>
+            <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+            <stringProp name="HTTPSampler.method">GET</stringProp>
+            <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+            <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+            <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+              <collectionProp name="Arguments.arguments"/>
+            </elementProp>
+          </HTTPSamplerProxy>
+          <hashTree>
+            <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+              <collectionProp name="HeaderManager.headers">
+                <elementProp name="Sec-Fetch-Mode" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Mode</stringProp>
+                  <stringProp name="Header.value">navigate</stringProp>
+                </elementProp>
+                <elementProp name="Referer" elementType="Header">
+                  <stringProp name="Header.name">Referer</stringProp>
+                  <stringProp name="Header.value">https://petstore.octoperf.com/actions/Catalog.action</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Site" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Site</stringProp>
+                  <stringProp name="Header.value">same-origin</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Language" elementType="Header">
+                  <stringProp name="Header.name">Accept-Language</stringProp>
+                  <stringProp name="Header.value">en-US,en;q=0.5</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-User" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-User</stringProp>
+                  <stringProp name="Header.value">?1</stringProp>
+                </elementProp>
+                <elementProp name="Priority" elementType="Header">
+                  <stringProp name="Header.name">Priority</stringProp>
+                  <stringProp name="Header.value">u=0, i</stringProp>
+                </elementProp>
+                <elementProp name="Accept" elementType="Header">
+                  <stringProp name="Header.name">Accept</stringProp>
+                  <stringProp name="Header.value">text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8</stringProp>
+                </elementProp>
+                <elementProp name="Upgrade-Insecure-Requests" elementType="Header">
+                  <stringProp name="Header.name">Upgrade-Insecure-Requests</stringProp>
+                  <stringProp name="Header.value">1</stringProp>
+                </elementProp>
+                <elementProp name="Accept-Encoding" elementType="Header">
+                  <stringProp name="Header.name">Accept-Encoding</stringProp>
+                  <stringProp name="Header.value">gzip, deflate, br, zstd</stringProp>
+                </elementProp>
+                <elementProp name="User-Agent" elementType="Header">
+                  <stringProp name="Header.name">User-Agent</stringProp>
+                  <stringProp name="Header.value">Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:146.0) Gecko/20100101 Firefox/146.0</stringProp>
+                </elementProp>
+                <elementProp name="Sec-Fetch-Dest" elementType="Header">
+                  <stringProp name="Header.name">Sec-Fetch-Dest</stringProp>
+                  <stringProp name="Header.value">document</stringProp>
+                </elementProp>
+              </collectionProp>
+            </HeaderManager>
+            <hashTree/>
+          </hashTree>
+        </hashTree>
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <url>true</url>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+      </hashTree>
+      <ProxyControl guiclass="ProxyControlGui" testclass="ProxyControl" testname="HTTP(S) Test Script Recorder">
+        <stringProp name="ProxyControlGui.port">8080</stringProp>
+        <collectionProp name="ProxyControlGui.exclude_list"/>
+        <collectionProp name="ProxyControlGui.include_list"/>
+        <boolProp name="ProxyControlGui.capture_http_headers">true</boolProp>
+        <intProp name="ProxyControlGui.grouping_mode">0</intProp>
+        <boolProp name="ProxyControlGui.add_assertion">false</boolProp>
+        <stringProp name="ProxyControlGui.sampler_type_name"></stringProp>
+        <boolProp name="ProxyControlGui.sampler_redirect_automatically">false</boolProp>
+        <boolProp name="ProxyControlGui.sampler_follow_redirects">true</boolProp>
+        <boolProp name="ProxyControlGui.use_keepalive">true</boolProp>
+        <boolProp name="ProxyControlGui.detect_graphql_request">true</boolProp>
+        <boolProp name="ProxyControlGui.sampler_download_images">false</boolProp>
+        <intProp name="ProxyControlGui.proxy_http_sampler_naming_mode">0</intProp>
+        <stringProp name="ProxyControlGui.default_encoding"></stringProp>
+        <stringProp name="ProxyControlGui.proxy_prefix_http_sampler_name">Signout</stringProp>
+        <stringProp name="ProxyControlGui.proxy_pause_http_sampler"></stringProp>
+        <boolProp name="ProxyControlGui.notify_child_sl_filtered">false</boolProp>
+        <boolProp name="ProxyControlGui.regex_match">false</boolProp>
+        <stringProp name="ProxyControlGui.content_type_include"></stringProp>
+        <stringProp name="ProxyControlGui.content_type_exclude"></stringProp>
+      </ProxyControl>
+      <hashTree/>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>

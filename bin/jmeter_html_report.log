@@ -1,0 +1,123 @@
+2025-12-19 18:08:01,700 INFO o.a.j.u.JMeterUtils: Setting Locale to en_IN
+2025-12-19 18:08:01,714 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2025-12-19 18:08:01,714 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2025-12-19 18:08:01,714 INFO o.a.j.JMeter: Loading additional properties from: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/user.properties
+2025-12-19 18:08:01,717 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-12-19 18:08:01,717 INFO o.a.j.JMeter: Version 5.6.3
+2025-12-19 18:08:01,717 INFO o.a.j.JMeter: java.version=20.0.1
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: os.name=Mac OS X
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: os.arch=aarch64
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: os.version=15.7.2
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: file.encoding=UTF-8
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: java.awt.headless=true
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: Max memory     =2147483648
+2025-12-19 18:08:01,718 INFO o.a.j.JMeter: Available Processors =8
+2025-12-19 18:08:01,723 INFO o.a.j.JMeter: Default Locale=English (India)
+2025-12-19 18:08:01,723 INFO o.a.j.JMeter: JMeter  Locale=English (India)
+2025-12-19 18:08:01,723 INFO o.a.j.JMeter: JMeterHome=/Users/DA20449675/Downloads/apache-jmeter-5.6.3
+2025-12-19 18:08:01,723 INFO o.a.j.JMeter: user.dir  =/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin
+2025-12-19 18:08:01,723 INFO o.a.j.JMeter: PWD       =/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin
+2025-12-19 18:08:01,726 INFO o.a.j.JMeter: IP: 192.168.0.188 Name: FVFHXHTQQ6LR FullName: 192.168.0.188
+2025-12-19 18:08:01,733 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4'
+2025-12-19 18:08:01,735 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2025-12-19 18:08:01,735 INFO o.a.j.r.d.ReportGenerator: Will only generate report from results file: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/Results/result2.csv
+2025-12-19 18:08:01,735 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/reportgenerator.properties
+2025-12-19 18:08:01,736 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2025-12-19 18:08:01,738 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2025-12-19 18:08:01,739 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2025-12-19 18:08:01,742 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2025-12-19 18:08:01,742 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2025-12-19 18:08:01,742 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2025-12-19 18:08:01,743 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2025-12-19 18:08:01,743 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2025-12-19 18:08:01,743 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2025-12-19 18:08:01,744 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,746 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2025-12-19 18:08:01,747 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-19 18:08:01,747 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2025-12-19 18:08:01,747 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2025-12-19 18:08:01,747 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2025-12-19 18:08:01,747 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2025-12-19 18:08:01,747 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2025-12-19 18:08:01,860 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-12-19 18:08:01,876 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-12-19 18:08:01,878 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-12-19 18:08:01,887 WARN o.a.j.s.CSVSaveService: Unknown column name 1766147456801
+2025-12-19 18:08:01,889 WARN o.a.j.r.c.CsvSampleReader: File '/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/Results/result2.csv' does not contain the field names header, ensure the jmeter.save.saveservice.* properties are the same as when the CSV file was created or the file may be read incorrectly when generating report
+2025-12-19 18:08:01,891 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2025-12-19 18:08:01,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2025-12-19 18:08:01,917 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2025-12-19 18:08:01,919 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2025-12-19 18:08:01,919 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2025-12-19 18:08:01,922 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2025-12-19 18:08:01,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2025-12-19 18:08:01,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2025-12-19 18:08:01,923 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2025-12-19 18:08:01,931 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2025-12-19 18:08:01,931 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2025-12-19 18:08:01,932 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2025-12-19 18:08:01,932 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2025-12-19 18:08:01,934 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2025-12-19 18:08:01,934 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 21 samples
+2025-12-19 18:08:01,934 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2025-12-19 18:08:01,934 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2025-12-19 18:08:01,935 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2025-12-19 18:08:01,936 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2025-12-19 18:08:01,936 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 45 samples
+2025-12-19 18:08:01,936 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 9 samples
+2025-12-19 18:08:01,936 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 3 samples
+2025-12-19 18:08:01,936 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 3 samples produced in 33ms on channel 0
+2025-12-19 18:08:01,936 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2025-12-19 18:08:01,974 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2025-12-19 18:08:01,974 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2025-12-19 18:08:01,975 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2025-12-19 18:08:01,975 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2025-12-19 18:08:01,975 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4/statistics.json
+2025-12-19 18:08:01,993 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2025-12-19 18:08:01,994 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4
+2025-12-19 18:08:02,054 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4, creating folder structure
+2025-12-19 18:08:02,056 INFO o.a.j.r.d.TemplateVisitor: Copying folder from '/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template' to '/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4', got message: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4, found non empty folder with following content [/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4/statistics.json], will be ignored
+2025-12-19 18:08:02,231 ERROR o.a.j.JMeter: An error occurred: 
+org.apache.jmeter.report.dashboard.GenerationException: Data exporter "html" is unable to export data.
+	at org.apache.jmeter.report.dashboard.ReportGenerator.exportData(ReportGenerator.java:389) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.report.dashboard.ReportGenerator.generate(ReportGenerator.java:261) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.JMeter.start(JMeter.java:485) [ApacheJMeter_core.jar:5.6.3]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:578) ~[?:?]
+	at org.apache.jmeter.NewDriver.main(NewDriver.java:259) [ApacheJMeter.jar:5.6.3]
+Caused by: org.apache.jmeter.report.dashboard.ExportException: Unable to process template files.
+	at org.apache.jmeter.report.dashboard.HtmlTemplateExporter.export(HtmlTemplateExporter.java:457) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.report.dashboard.ReportGenerator.exportData(ReportGenerator.java:383) ~[ApacheJMeter_core.jar:5.6.3]
+	... 5 more
+Caused by: java.nio.file.FileSystemException: /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/report-template/report4/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/report3/.DS_Store: File name too long
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:100) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106) ~[?:?]
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111) ~[?:?]
+	at java.base/sun.nio.fs.UnixFileSystem.copyFile(UnixFileSystem.java:669) ~[?:?]
+	at java.base/sun.nio.fs.BsdFileSystem.copyFile(BsdFileSystem.java:154) ~[?:?]
+	at java.base/sun.nio.fs.UnixFileSystem.copy(UnixFileSystem.java:1061) ~[?:?]
+	at java.base/sun.nio.fs.UnixFileSystemProvider.copy(UnixFileSystemProvider.java:300) ~[?:?]
+	at java.base/java.nio.file.Files.copy(Files.java:1303) ~[?:?]
+	at org.apache.jmeter.report.dashboard.TemplateVisitor.visitFile(TemplateVisitor.java:128) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.report.dashboard.TemplateVisitor.visitFile(TemplateVisitor.java:49) ~[ApacheJMeter_core.jar:5.6.3]
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2781) ~[?:?]
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2852) ~[?:?]
+	at org.apache.jmeter.report.dashboard.HtmlTemplateExporter.export(HtmlTemplateExporter.java:455) ~[ApacheJMeter_core.jar:5.6.3]
+	at org.apache.jmeter.report.dashboard.ReportGenerator.exportData(ReportGenerator.java:383) ~[ApacheJMeter_core.jar:5.6.3]
+	... 5 more

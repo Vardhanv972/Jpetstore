@@ -1,0 +1,1056 @@
+2026-01-20 11:52:00,635 INFO o.a.j.u.JMeterUtils: Setting Locale to en_IN
+2026-01-20 11:52:00,671 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2026-01-20 11:52:00,672 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: Version 5.6.3
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: java.version=20.0.1
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: os.name=Mac OS X
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: os.arch=aarch64
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: os.version=15.7.2
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-01-20 11:52:00,675 INFO o.a.j.JMeter: java.awt.headless=null
+2026-01-20 11:52:00,676 INFO o.a.j.JMeter: Max memory     =2147483648
+2026-01-20 11:52:00,676 INFO o.a.j.JMeter: Available Processors =8
+2026-01-20 11:52:00,681 INFO o.a.j.JMeter: Default Locale=English (India)
+2026-01-20 11:52:00,681 INFO o.a.j.JMeter: JMeter  Locale=English (India)
+2026-01-20 11:52:00,681 INFO o.a.j.JMeter: JMeterHome=/Users/DA20449675/Downloads/apache-jmeter-5.6.3
+2026-01-20 11:52:00,681 INFO o.a.j.JMeter: user.dir  =/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin
+2026-01-20 11:52:00,681 INFO o.a.j.JMeter: PWD       =/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin
+2026-01-20 11:52:00,694 INFO o.a.j.JMeter: IP: 10.152.34.196 Name: FVFHXHTQQ6LR FullName: 10.152.34.196
+2026-01-20 11:52:00,701 INFO o.a.j.JMeter: Loaded icon properties from org/apache/jmeter/images/icon.properties
+2026-01-20 11:52:02,076 INFO o.a.j.JMeterGuiLauncher: Setting LAF to: laf:com.apple.laf.AquaLookAndFeel
+2026-01-20 11:52:03,599 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-20 11:52:03,648 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.action.Command], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-20 11:52:03,809 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-20 11:52:03,810 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.gui.plugin.MenuCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-20 11:52:03,862 INFO o.j.r.JARSourceHTTP: Requesting https://jmeter-plugins.org/repo/?installID=mac_os_x-2cb2ebeb154ce6f596292ba8884679c5-gui
+2026-01-20 11:52:05,516 WARN o.j.r.PluginManagerMenuItem: Failed to load plugin updates info
+javax.net.ssl.SSLHandshakeException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:130) ~[?:?]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:378) ~[?:?]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:321) ~[?:?]
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:316) ~[?:?]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1318) ~[?:?]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.onConsumeCertificate(CertificateMessage.java:1195) ~[?:?]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.consume(CertificateMessage.java:1138) ~[?:?]
+	at java.base/sun.security.ssl.SSLHandshake.consume(SSLHandshake.java:393) ~[?:?]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:469) ~[?:?]
+	at java.base/sun.security.ssl.HandshakeContext.dispatch(HandshakeContext.java:447) ~[?:?]
+	at java.base/sun.security.ssl.TransportContext.dispatch(TransportContext.java:201) ~[?:?]
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:172) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1506) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1421) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455) ~[?:?]
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426) ~[?:?]
+	at org.apache.http.conn.ssl.SSLSocketFactory.createLayeredSocket(SSLSocketFactory.java:570) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.conn.ssl.SSLSocketFactory.connectSocket(SSLSocketFactory.java:554) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.conn.ssl.SSLSocketFactory.connectSocket(SSLSocketFactory.java:415) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:180) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.conn.ManagedClientConnectionImpl.open(ManagedClientConnectionImpl.java:326) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.client.DefaultRequestDirector.tryConnect(DefaultRequestDirector.java:605) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.client.DefaultRequestDirector.execute(DefaultRequestDirector.java:440) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.client.AbstractHttpClient.doExecute(AbstractHttpClient.java:835) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:56) ~[httpclient-4.5.14.jar:4.5.14]
+	at org.jmeterplugins.repository.JARSourceHTTP.execute(JARSourceHTTP.java:499) ~[jmeter-plugins-manager-1.11.jar:?]
+	at org.jmeterplugins.repository.JARSourceHTTP.execute(JARSourceHTTP.java:494) ~[jmeter-plugins-manager-1.11.jar:?]
+	at org.jmeterplugins.repository.JARSourceHTTP.getJSON(JARSourceHTTP.java:152) ~[jmeter-plugins-manager-1.11.jar:?]
+	at org.jmeterplugins.repository.JARSourceHTTP.getRepositories(JARSourceHTTP.java:276) ~[jmeter-plugins-manager-1.11.jar:?]
+	at org.jmeterplugins.repository.JARSourceHTTP.getRepo(JARSourceHTTP.java:304) ~[jmeter-plugins-manager-1.11.jar:?]
+	at org.jmeterplugins.repository.PluginManager.load(PluginManager.java:71) ~[jmeter-plugins-manager-1.11.jar:?]
+	at org.jmeterplugins.repository.PluginManagerMenuItem$1.run(PluginManagerMenuItem.java:38) [jmeter-plugins-manager-1.11.jar:?]
+Caused by: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:388) ~[?:?]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:271) ~[?:?]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:256) ~[?:?]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:230) ~[?:?]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:132) ~[?:?]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1302) ~[?:?]
+	... 28 more
+Caused by: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.build(SunCertPathBuilder.java:146) ~[?:?]
+	at java.base/sun.security.provider.certpath.SunCertPathBuilder.engineBuild(SunCertPathBuilder.java:127) ~[?:?]
+	at java.base/java.security.cert.CertPathBuilder.build(CertPathBuilder.java:297) ~[?:?]
+	at java.base/sun.security.validator.PKIXValidator.doBuild(PKIXValidator.java:383) ~[?:?]
+	at java.base/sun.security.validator.PKIXValidator.engineValidate(PKIXValidator.java:271) ~[?:?]
+	at java.base/sun.security.validator.Validator.validate(Validator.java:256) ~[?:?]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkTrusted(X509TrustManagerImpl.java:230) ~[?:?]
+	at java.base/sun.security.ssl.X509TrustManagerImpl.checkServerTrusted(X509TrustManagerImpl.java:132) ~[?:?]
+	at java.base/sun.security.ssl.CertificateMessage$T13CertificateConsumer.checkServerCerts(CertificateMessage.java:1302) ~[?:?]
+	... 28 more
+2026-01-21 14:02:27,209 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-01-21 14:02:27,214 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-01-21 14:02:27,214 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-01-21 14:02:27,214 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-01-21 14:02:27,214 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-01-21 14:02:27,214 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-01-21 14:02:32,645 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-01-21 14:02:32,646 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-01-21 14:02:32,646 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-01-21 14:02:32,646 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-01-21 14:02:32,729 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-21 14:02:32,732 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-21 14:02:32,769 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-21 14:02:32,771 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:51:49,906 INFO o.a.j.s.FileServer: Default base='/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin'
+2026-01-22 11:51:49,914 INFO o.a.j.s.FileServer: Set new base='/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin'
+2026-01-22 11:51:50,222 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-01-22 11:51:50,230 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-01-22 11:51:50,232 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-01-22 11:51:50,264 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 11:51:50,265 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 11:51:50,265 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 11:51:50,265 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-01-22 11:51:50,265 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-01-22 11:51:50,383 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:51:50,429 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.functions.Function], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:51:50,458 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 11:51:50,520 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 11:51:50,520 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 11:51:50,521 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 11:51:50,521 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 11:51:50,523 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 11:51:50,523 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 11:51:50,523 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 11:51:50,530 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = FVFHXHTQQ6LR
+2026-01-22 11:51:50,534 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-01-22 11:51:50,833 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2026-01-22 11:51:50,835 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-01-22 11:51:50,835 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-01-22 11:51:50,878 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2026-01-22 11:51:50,879 INFO o.a.j.u.SSLManager: KeyStore created OK
+2026-01-22 11:51:50,879 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2026-01-22 11:51:52,019 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 11:51:52,020 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 11:51:52,020 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 11:51:52,021 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 11:52:09,879 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:09,886 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:09,905 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:09,907 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:15,223 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:15,228 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:15,244 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:15,245 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:19,753 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:19,757 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:19,775 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:19,777 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:28,375 INFO o.a.j.e.KeyToolUtils: keytool found at 'keytool'
+2026-01-22 11:52:28,376 INFO o.a.j.p.h.p.ProxyControl: HTTP(S) Test Script Recorder SSL Proxy will use keys that support embedded 3rd party resources in file /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:52:57,969 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:57,974 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:58,005 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:52:58,006 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:53:10,194 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:53:10,197 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.ResultRenderer], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:53:10,213 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:53:10,214 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:53:45,663 WARN o.a.j.p.h.p.ProxyControl: Existing ROOT Certificate has expired, a new one will be created, ensure you install it in browser, message: NotAfter: Wed Jan 14 18:36:37 IST 2026
+java.security.cert.CertificateExpiredException: NotAfter: Wed Jan 14 18:36:37 IST 2026
+	at java.base/sun.security.x509.CertificateValidity.valid(CertificateValidity.java:182) ~[?:?]
+	at java.base/sun.security.x509.X509CertImpl.checkValidity(X509CertImpl.java:534) ~[?:?]
+	at org.apache.jmeter.protocol.http.proxy.ProxyControl.initDynamicKeyStore(ProxyControl.java:1583) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.proxy.ProxyControl.initKeyStore(ProxyControl.java:1529) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.proxy.ProxyControl.startProxy(ProxyControl.java:536) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.proxy.gui.ProxyControlGui.startProxy(ProxyControlGui.java:630) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.proxy.gui.ProxyControlGui.actionPerformed(ProxyControlGui.java:468) ~[ApacheJMeter_http.jar:5.6.3]
+	at java.desktop/javax.swing.AbstractButton.fireActionPerformed(AbstractButton.java:1972) ~[?:?]
+	at java.desktop/javax.swing.AbstractButton$Handler.actionPerformed(AbstractButton.java:2314) ~[?:?]
+	at java.desktop/javax.swing.DefaultButtonModel.fireActionPerformed(DefaultButtonModel.java:407) ~[?:?]
+	at java.desktop/javax.swing.DefaultButtonModel.setPressed(DefaultButtonModel.java:262) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicButtonListener.mouseReleased(BasicButtonListener.java:279) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6620) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4575) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 11:53:45,675 INFO o.a.j.p.h.p.ProxyControl: Creating HTTP(S) Test Script Recorder Root CA in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks, ensure you install certificate in your Browser for recording
+2026-01-22 11:53:48,805 INFO o.a.j.p.h.p.ProxyControl: Created keystore in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:53:48,828 INFO o.a.j.p.h.p.Daemon: Creating Daemon Socket on port: 8888
+2026-01-22 11:53:48,836 INFO o.a.j.p.h.p.Daemon: Test Script Recorder up and running!
+2026-01-22 11:55:06,893 INFO o.a.j.p.h.p.Daemon: HTTP(S) Test Script Recorder stopped
+2026-01-22 11:55:06,939 INFO o.a.j.p.h.p.ProxyControl: Valid alias found for :root_ca:
+2026-01-22 11:55:06,940 INFO o.a.j.p.h.p.ProxyControl: Valid alias found for :intermediate_ca:
+2026-01-22 11:55:06,940 INFO o.a.j.p.h.p.Daemon: Creating Daemon Socket on port: 8080
+2026-01-22 11:55:06,941 INFO o.a.j.p.h.p.Daemon: Test Script Recorder up and running!
+2026-01-22 11:55:14,897 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.protocol.http.proxy.SamplerCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:55:14,908 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.protocol.http.proxy.SamplerCreator], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 11:55:14,916 INFO o.a.j.p.h.p.Proxy: Proxy will remove the headers: If-Modified-Since,If-None-Match,Host
+2026-01-22 11:55:14,919 INFO o.a.j.p.h.p.ProxyControl: [49939]  Creating entry petstore.octoperf.com in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:17,046 INFO o.a.j.p.h.p.Proxy: [49939]  KeyStore for SSL loaded OK and put host 'petstore.octoperf.com' in map with key (petstore.octoperf.com)
+2026-01-22 11:55:17,099 WARN o.a.j.p.h.p.Proxy: [49939]  Problem with SSL certificate for url  for 'petstore.octoperf.com'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:17,149 INFO o.a.j.p.h.p.ProxyControl: [49943]  Creating entry mitmdetection.services.mozilla.com in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:17,527 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-1 into controller Launch
+2026-01-22 11:55:17,535 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-2 into controller Launch
+2026-01-22 11:55:17,536 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-3 into controller Launch
+2026-01-22 11:55:18,831 INFO o.a.j.p.h.p.Proxy: [49943]  KeyStore for SSL loaded OK and put host 'mitmdetection.services.mozilla.com' in map with key (mitmdetection.services.mozilla.com)
+2026-01-22 11:55:18,870 WARN o.a.j.p.h.p.Proxy: [49943]  Problem with SSL certificate for url  for 'mitmdetection.services.mozilla.com'? Ensure browser is set to accept the JMeter proxy cert: Connection reset by peer
+2026-01-22 11:55:19,166 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-4 into controller Launch
+2026-01-22 11:55:19,174 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-5 into controller Launch
+2026-01-22 11:55:19,178 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-6 into controller Launch
+2026-01-22 11:55:46,472 INFO o.a.j.p.h.p.ProxyControl: [49976]  Creating entry img-getpocket.cdn.mozilla.net in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:48,810 INFO o.a.j.p.h.p.ProxyControl: [49983]  Creating entry prod-images.merino.prod.webservices.mozgcp.net in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:48,824 INFO o.a.j.p.h.p.Proxy: [49976]  KeyStore for SSL loaded OK and put host 'img-getpocket.cdn.mozilla.net' in map with key (img-getpocket.cdn.mozilla.net)
+2026-01-22 11:55:48,874 WARN o.a.j.p.h.p.Proxy: [49976]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,877 WARN o.a.j.p.h.p.Proxy: [49985]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,881 WARN o.a.j.p.h.p.Proxy: [49987]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,886 WARN o.a.j.p.h.p.Proxy: [49986]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,896 WARN o.a.j.p.h.p.Proxy: [49991]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,904 WARN o.a.j.p.h.p.Proxy: [49990]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,907 WARN o.a.j.p.h.p.Proxy: [49992]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,926 WARN o.a.j.p.h.p.Proxy: [49994]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,932 WARN o.a.j.p.h.p.Proxy: [49998]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:48,934 WARN o.a.j.p.h.p.Proxy: [49999]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,936 WARN o.a.j.p.h.p.Proxy: [49995]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:48,938 WARN o.a.j.p.h.p.Proxy: [49996]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,943 WARN o.a.j.p.h.p.Proxy: [49997]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:48,945 WARN o.a.j.p.h.p.Proxy: [50000]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:49,270 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-7 into controller Launch
+2026-01-22 11:55:49,273 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-8 into controller Launch
+2026-01-22 11:55:49,276 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-9 into controller Launch
+2026-01-22 11:55:51,311 INFO o.a.j.p.h.p.ProxyControl: [50007]  Creating entry incoming.telemetry.mozilla.org in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:51,339 INFO o.a.j.p.h.p.Proxy: [49983]  KeyStore for SSL loaded OK and put host 'prod-images.merino.prod.webservices.mozgcp.net' in map with key (prod-images.merino.prod.webservices.mozgcp.net)
+2026-01-22 11:55:51,344 WARN o.a.j.p.h.p.Proxy: [49977]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:51,345 WARN o.a.j.p.h.p.Proxy: [49978]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:51,358 WARN o.a.j.p.h.p.Proxy: [49983]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:51,358 WARN o.a.j.p.h.p.Proxy: [49982]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:51,509 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-10 into controller Launch
+2026-01-22 11:55:51,714 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-11 into controller Launch
+2026-01-22 11:55:51,717 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-12 into controller Launch
+2026-01-22 11:55:53,198 INFO o.a.j.p.h.p.ProxyControl: [50006]  Creating entry aus5.mozilla.org in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:53,291 INFO o.a.j.p.h.p.Proxy: [50007]  KeyStore for SSL loaded OK and put host 'incoming.telemetry.mozilla.org' in map with key (incoming.telemetry.mozilla.org)
+2026-01-22 11:55:53,301 WARN o.a.j.p.h.p.Proxy: [50007]  Problem with SSL certificate for url  for 'incoming.telemetry.mozilla.org'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:53,313 WARN o.a.j.p.h.p.Proxy: [50015]  Problem with SSL certificate for url  for 'incoming.telemetry.mozilla.org'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:54,568 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-13 into controller Launch
+2026-01-22 11:55:54,776 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-14 into controller Launch
+2026-01-22 11:55:54,778 WARN o.a.j.p.h.p.Proxy: [50024]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:54,855 WARN o.a.j.p.h.p.Proxy: [50027]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:54,976 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-15 into controller Launch
+2026-01-22 11:55:54,978 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-16 into controller Launch
+2026-01-22 11:55:55,181 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-17 into controller Launch
+2026-01-22 11:55:55,183 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-18 into controller Launch
+2026-01-22 11:55:55,280 INFO o.a.j.p.h.p.ProxyControl: [50017]  Creating entry mozilla-ohttp.fastly-edge.com in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:55:55,398 INFO o.a.j.p.h.p.Proxy: [50006]  KeyStore for SSL loaded OK and put host 'aus5.mozilla.org' in map with key (aus5.mozilla.org)
+2026-01-22 11:55:55,414 WARN o.a.j.p.h.p.Proxy: [50006]  Problem with SSL certificate for url  for 'aus5.mozilla.org'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:55,590 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-19 into controller Launch
+2026-01-22 11:55:55,759 WARN o.a.j.p.h.p.Proxy: [50038]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:55,792 WARN o.a.j.p.h.p.Proxy: [50041]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:55,794 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-21 into controller Launch
+2026-01-22 11:55:55,795 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-20 into controller Launch
+2026-01-22 11:55:55,858 WARN o.a.j.p.h.p.Proxy: [50042]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:56,409 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-22 into controller Launch
+2026-01-22 11:55:56,411 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-24 into controller Launch
+2026-01-22 11:55:56,412 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-23 into controller Launch
+2026-01-22 11:55:56,767 WARN o.a.j.p.h.p.Proxy: [50047]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:56,777 WARN o.a.j.p.h.p.Proxy: [50050]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:56,788 WARN o.a.j.p.h.p.Proxy: [50051]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:57,021 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-25 into controller Launch
+2026-01-22 11:55:57,023 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-26 into controller Launch
+2026-01-22 11:55:57,027 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-27 into controller Launch
+2026-01-22 11:55:57,208 INFO o.a.j.p.h.p.Proxy: [50017]  KeyStore for SSL loaded OK and put host 'mozilla-ohttp.fastly-edge.com' in map with key (mozilla-ohttp.fastly-edge.com)
+2026-01-22 11:55:57,217 WARN o.a.j.p.h.p.Proxy: [50017]  Problem with SSL certificate for url  for 'mozilla-ohttp.fastly-edge.com'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:57,429 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-28 into controller Launch
+2026-01-22 11:55:57,635 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-29 into controller Launch
+2026-01-22 11:55:57,781 WARN o.a.j.p.h.p.Proxy: [50064]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:57,789 WARN o.a.j.p.h.p.Proxy: [50065]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:57,799 WARN o.a.j.p.h.p.Proxy: [50067]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:55:58,650 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-31 into controller Launch
+2026-01-22 11:55:58,658 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-32 into controller Launch
+2026-01-22 11:55:58,665 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-33 into controller Launch
+2026-01-22 11:55:58,922 WARN o.a.j.p.h.p.Proxy: [50073]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:58,934 WARN o.a.j.p.h.p.Proxy: [50075]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:59,953 WARN o.a.j.p.h.p.Proxy: [50077]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:55:59,977 WARN o.a.j.p.h.p.Proxy: [50078]  Problem with SSL certificate for url  for 'img-getpocket.cdn.mozilla.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:00,072 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-30 into controller Launch
+2026-01-22 11:56:00,078 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-34 into controller Launch
+2026-01-22 11:56:00,277 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-35 into controller Launch
+2026-01-22 11:56:00,280 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-36 into controller Launch
+2026-01-22 11:56:01,960 WARN o.a.j.p.h.p.Proxy: [50084]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Received fatal alert: bad_certificate
+2026-01-22 11:56:02,110 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-37 into controller Launch
+2026-01-22 11:56:02,313 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-38 into controller Launch
+2026-01-22 11:56:02,518 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-39 into controller Launch
+2026-01-22 11:56:02,958 WARN o.a.j.p.h.p.Proxy: [50091]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:03,128 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-40 into controller Launch
+2026-01-22 11:56:03,535 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-42 into controller Launch
+2026-01-22 11:56:03,538 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-41 into controller Launch
+2026-01-22 11:56:03,968 WARN o.a.j.p.h.p.Proxy: [50098]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:04,759 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-43 into controller Launch
+2026-01-22 11:56:04,765 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-45 into controller Launch
+2026-01-22 11:56:05,773 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-44 into controller Launch
+2026-01-22 11:56:07,715 WARN o.a.j.p.h.p.Proxy: [50107]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:08,006 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-46 into controller Launch
+2026-01-22 11:56:08,010 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-47 into controller Launch
+2026-01-22 11:56:08,083 WARN o.a.j.p.h.p.Proxy: [50114]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Connection reset by peer
+2026-01-22 11:56:08,415 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-49 into controller Launch
+2026-01-22 11:56:08,424 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-48 into controller Launch
+2026-01-22 11:56:08,428 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-51 into controller Launch
+2026-01-22 11:56:08,431 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-50 into controller Launch
+2026-01-22 11:56:09,126 WARN o.a.j.p.h.p.Proxy: [50121]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:09,430 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-52 into controller Launch
+2026-01-22 11:56:09,433 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-54 into controller Launch
+2026-01-22 11:56:09,437 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-53 into controller Launch
+2026-01-22 11:56:10,133 WARN o.a.j.p.h.p.Proxy: [50130]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:10,448 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-55 into controller Launch
+2026-01-22 11:56:10,455 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-57 into controller Launch
+2026-01-22 11:56:10,460 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-56 into controller Launch
+2026-01-22 11:56:11,165 WARN o.a.j.p.h.p.Proxy: [50139]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:11,461 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-58 into controller Launch
+2026-01-22 11:56:11,667 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-60 into controller Launch
+2026-01-22 11:56:11,670 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-59 into controller Launch
+2026-01-22 11:56:12,182 WARN o.a.j.p.h.p.Proxy: [50147]  Problem with SSL certificate for url  for 'prod-images.merino.prod.webservices.mozgcp.net'? Ensure browser is set to accept the JMeter proxy cert: Broken pipe
+2026-01-22 11:56:12,480 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/canonical.html-61 into controller Launch
+2026-01-22 11:56:12,485 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-63 into controller Launch
+2026-01-22 11:56:13,490 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/success.txt-62 into controller Launch
+2026-01-22 11:56:25,383 INFO o.a.j.p.h.p.ProxyControl: [50176]  Creating entry download.mozilla.org in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:56:25,479 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/update/6/Firefox/146.0.1/20251217121356/Darwin_aarch64-gcc3/en-US/release/Darwin%252024.6.0/ISET%3ANEON%2CMEM%3A8192/default/default/update.xml-64 into controller Launch
+2026-01-22 11:56:27,290 INFO o.a.j.p.h.p.Proxy: [50176]  KeyStore for SSL loaded OK and put host 'download.mozilla.org' in map with key (download.mozilla.org)
+2026-01-22 11:56:30,963 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/-65 into controller Launch
+2026-01-22 11:56:30,966 INFO o.a.j.p.h.p.ProxyControl: [50184]  Creating entry download-installer.cdn.mozilla.net in /Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin/proxyserver.jks
+2026-01-22 11:56:32,717 INFO o.a.j.p.h.p.Proxy: [50184]  KeyStore for SSL loaded OK and put host 'download-installer.cdn.mozilla.net' in map with key (download-installer.cdn.mozilla.net)
+2026-01-22 11:57:46,812 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/actions/Catalog.action-67 into controller Launch
+2026-01-22 11:57:47,628 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/css/jpetstore.css-68 into controller Launch
+2026-01-22 11:57:48,439 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/separator.gif-73 into controller Launch
+2026-01-22 11:57:48,643 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/sm_dogs.gif-74 into controller Launch
+2026-01-22 11:57:48,647 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/cart.gif-71 into controller Launch
+2026-01-22 11:57:48,651 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/sm_reptiles.gif-72 into controller Launch
+2026-01-22 11:57:49,456 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/fish_icon.gif-78 into controller Launch
+2026-01-22 11:57:49,661 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/dogs_icon.gif-79 into controller Launch
+2026-01-22 11:57:49,866 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/logo-topbar.svg-70 into controller Launch
+2026-01-22 11:57:49,868 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/sm_cats.gif-76 into controller Launch
+2026-01-22 11:57:50,619 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/splash.gif-75 into controller Launch
+2026-01-22 11:57:50,628 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/cats_icon.gif-80 into controller Launch
+2026-01-22 11:57:50,889 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/birds_icon.gif-82 into controller Launch
+2026-01-22 11:57:50,892 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/reptiles_icon.gif-81 into controller Launch
+2026-01-22 11:57:51,478 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/sm_fish.gif-69 into controller Launch
+2026-01-22 11:57:52,115 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/images/sm_birds.gif-77 into controller Launch
+2026-01-22 11:58:04,724 INFO o.a.j.p.h.p.ProxyControl: Add sample Click_Launch/actions/Catalog.action-83 into controller Click_Launch
+2026-01-22 11:58:19,528 INFO o.a.j.p.h.p.ProxyControl: Add sample Click_Signin/actions/Account.action-84 into controller Click_Signin
+2026-01-22 11:58:27,655 INFO o.a.j.p.h.p.ProxyControl: Add sample Launch/pub/firefox/releases/147.0.1/update/mac/en-US/firefox-146.0.1-147.0.1.partial.mar-66 into controller Enter_crece
+2026-01-22 11:58:41,461 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/9a4f596d-a6d0-46c9-baa7-ccb2f814f122-85 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:42,480 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/b63aa760-a132-4806-95fe-d85b22c74979-86 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:43,095 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/0af01eed-74f9-4b73-b940-0162cfd12aff-87 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:43,907 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/3e61fa05-5700-4bb0-8579-afab4e8c2bb5-88 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:44,522 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/-89 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:45,133 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/messaging-system/1/7a9261c7-3942-423e-8f50-595a6e07025b-90 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:45,540 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/5f4e4315-c720-4d34-be46-1df1aa223ade-91 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:46,355 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/actions/Account.action-92 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:46,558 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/messaging-system/1/4d7bf520-2df5-419e-8cb8-58cc430df2d7-93 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:46,961 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/8a6ef79a-2caf-4a14-af1a-7f805cdcc041-95 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:47,164 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/actions/Catalog.action-94 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:47,778 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/39a47090-8d3b-4bcf-bf4c-c5f315ba5b8b-96 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:48,184 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/images/banner_dogs.gif-97 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:48,592 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/messaging-system/1/d7ee4f42-ae63-4d02-8c00-eac2f53c7968-98 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:49,203 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/6e62fac6-7df5-4845-a212-a9c9be481197-99 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:49,609 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/7960937e-4ee6-4a21-87c1-79b922bce705-100 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:50,431 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/baseline/1/1ff22521-31e5-4043-af42-1de7bfb20644-101 into controller Enter_credentials_Clicksignin
+2026-01-22 11:58:51,038 INFO o.a.j.p.h.p.ProxyControl: Add sample Enter_credentials_Clicksignin/submit/firefox-desktop/usage-reporting/1/7573409c-f617-4aab-b9ea-504557b39a08-102 into controller Enter_credentials_Clicksignin
+2026-01-22 11:59:04,455 INFO o.a.j.p.h.p.ProxyControl: Add sample Signout/actions/Account.action-103 into controller Signout
+2026-01-22 11:59:05,263 INFO o.a.j.p.h.p.ProxyControl: Add sample Signout/actions/Catalog.action-104 into controller Signout
+2026-01-22 11:59:09,395 INFO o.a.j.p.h.p.Daemon: HTTP(S) Test Script Recorder stopped
+2026-01-22 12:01:04,473 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:01:04,475 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:01:04,481 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:01:04,514 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:01:04,515 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:01:04,515 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:01:04,515 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:01:04,517 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:01:04,517 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:01:04,518 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:01:50,984 INFO o.a.j.g.a.Start: Stopping test
+2026-01-22 12:01:51,021 INFO o.a.j.t.JMeterThread: Stopping: Thread Group 1-1
+2026-01-22 12:01:51,022 WARN o.a.j.t.JMeterThread: Interrupting: Thread Group 1-1 sampler: Launch/pub/firefox/releases/147.0.1/update/mac/en-US/firefox-146.0.1-147.0.1.partial.mar-66
+2026-01-22 12:01:51,042 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:01:51,043 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:01:51,061 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:02:13,337 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:02:13,338 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:02:13,340 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:02:13,367 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:02:13,367 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:02:13,367 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:02:13,368 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:02:13,370 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:02:13,370 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:02:13,371 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:02:18,756 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:�    �%�^���7��*�Sr��!��h��h�5�g�s�s�}د7
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�^"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:18,758 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:Jk�wh������g3n�Y�ˮ���%C�}�ʃ���Ja����C>Tgꎜ���3k��փ]��ʹ�ŀ�e��S�x��~L�qJ�(u��U^��I�U�"�ŝ��6�V���4�	��J���������fe�
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 1 in: "C�"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:312) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:22,470 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:02:22,470 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:02:22,472 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:02:22,473 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:02:35,096 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:B�,;ޢ��3�;q� ��� g��f�����J]�l�#��{����/�ԅm���6Y��+��X-�MQn��Y����f�g_2��%�bS�7����j� zo�Q<:���c	��	�	���R)"5��8���8���5*G5ہ��h��d78���hqZ�U���ϟ_2�N�����/����$�*�HC0�M�ID{T2��
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�b"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:35,097 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:�I��Z�LR+Im��08��#�e�0��X��D�x���nz�i�}�%�V�q
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�V"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:37,861 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:�    �%�^���7��*�Sr��!��h��h�5�g�s�s�}د7
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�^"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:37,862 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:Jk�wh������g3n�Y�ˮ���%C�}�ʃ���Ja����C>Tgꎜ���3k��փ]��ʹ�ŀ�e��S�x��~L�qJ�(u��U^��I�U�"�ŝ��6�V���4�	��J���������fe�
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 1 in: "C�"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:312) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:50,085 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:B�,;ޢ��3�;q� ��� g��f�����J]�l�#��{����/�ԅm���6Y��+��X-�MQn��Y����f�g_2��%�bS�7����j� zo�Q<:���c	��	�	���R)"5��8���8���5*G5ہ��h��d78���hqZ�U���ϟ_2�N�����/����$�*�HC0�M�ID{T2��
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�b"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:50,087 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:�I��Z�LR+Im��08��#�e�0��X��D�x���nz�i�}�%�V�q
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�V"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:02:51,008 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:��.*�!Q��4J�.��sE'�њ��WT��ow�+t[�u��ʦ����0#``�`����`X� ��t ���ߔ��.����Z�X)��d��(�2~}��ۦ�b]�`�I��P��#'$u��l��#��#��g�6��_HTTNG�ʨ�S���;â��/u�����?��S{���m�)����%lRwC5�pI�q�.A%�P|n�+�c���N�s�M�gPٚ�ڀU��3d{���bc�*�v�'L$����#'h���#`��  
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "lR"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:312) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:04:09,379 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:B�,;ޢ��3�;q� ��� g��f�����J]�l�#��{����/�ԅm���6Y��+��X-�MQn��Y����f�g_2��%�bS�7����j� zo�Q<:���c	��	�	���R)"5��8���8���5*G5ہ��h��d78���hqZ�U���ϟ_2�N�����/����$�*�HC0�M�ID{T2��
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�b"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:04:09,381 WARN o.a.j.p.h.v.RequestViewHTTP: Error decoding query, maybe your request parameters should be encoded:�I��Z�LR+Im��08��#�e�0��X��D�x���nz�i�}�%�V�q
+java.lang.IllegalArgumentException: URLDecoder: Illegal hex characters in escape (%) pattern - Error at index 0 in: "�V"
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:239) ~[?:?]
+	at java.base/java.net.URLDecoder.decode(URLDecoder.java:149) ~[?:?]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.decodeQuery(RequestViewHTTP.java:341) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.getQueryMap(RequestViewHTTP.java:296) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.protocol.http.visualizers.RequestViewHTTP.setSamplerResult(RequestViewHTTP.java:219) ~[ApacheJMeter_http.jar:5.6.3]
+	at org.apache.jmeter.visualizers.RequestPanel.setSamplerResult(RequestPanel.java:101) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.SamplerResultTab.setupTabPane(SamplerResultTab.java:256) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:395) ~[ApacheJMeter_components.jar:5.6.3]
+	at org.apache.jmeter.visualizers.ViewResultsFullVisualizer.valueChanged(ViewResultsFullVisualizer.java:373) ~[ApacheJMeter_components.jar:5.6.3]
+	at java.desktop/javax.swing.JTree.fireValueChanged(JTree.java:3018) ~[?:?]
+	at java.desktop/javax.swing.JTree$TreeSelectionRedirector.valueChanged(JTree.java:3519) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.fireValueChanged(DefaultTreeSelectionModel.java:650) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.notifyPathChange(DefaultTreeSelectionModel.java:1120) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPaths(DefaultTreeSelectionModel.java:306) ~[?:?]
+	at java.desktop/javax.swing.tree.DefaultTreeSelectionModel.setSelectionPath(DefaultTreeSelectionModel.java:200) ~[?:?]
+	at java.desktop/javax.swing.JTree.setSelectionPath(JTree.java:1708) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI.selectPathForEvent(BasicTreeUI.java:2761) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.handleSelection(BasicTreeUI.java:4096) ~[?:?]
+	at java.desktop/javax.swing.plaf.basic.BasicTreeUI$Handler.mousePressed(BasicTreeUI.java:4035) ~[?:?]
+	at java.desktop/java.awt.Component.processMouseEvent(Component.java:6617) ~[?:?]
+	at java.desktop/javax.swing.JComponent.processMouseEvent(JComponent.java:3398) ~[?:?]
+	at java.desktop/java.awt.Component.processEvent(Component.java:6385) ~[?:?]
+	at java.desktop/java.awt.Container.processEvent(Container.java:2266) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEventImpl(Component.java:4995) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2324) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.retargetMouseEvent(Container.java:4948) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.processMouseEvent(Container.java:4572) ~[?:?]
+	at java.desktop/java.awt.LightweightDispatcher.dispatchEvent(Container.java:4516) ~[?:?]
+	at java.desktop/java.awt.Container.dispatchEventImpl(Container.java:2310) ~[?:?]
+	at java.desktop/java.awt.Window.dispatchEventImpl(Window.java:2780) ~[?:?]
+	at java.desktop/java.awt.Component.dispatchEvent(Component.java:4827) ~[?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:775) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720) ~[?:?]
+	at java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) ~[?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:98) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:747) ~[?:?]
+	at java.desktop/java.awt.EventQueue$5.run(EventQueue.java:745) ~[?:?]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:400) [?:?]
+	at java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87) [?:?]
+	at java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:744) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101) [?:?]
+	at java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90) [?:?]
+2026-01-22 12:04:42,573 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 12:04:42,590 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 12:07:22,329 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/jmeter-plugins-manager-1.11.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 12:07:22,337 INFO o.a.j.r.ClassFinder: Will scan jar /Users/DA20449675/Downloads/apache-jmeter-5.6.3/lib/ext/har-convertor-jmeter-plugin-8.0-jar-with-dependencies.jar with filter ExtendsClassFilter [parents=[interface org.apache.jmeter.visualizers.RequestView], inner=false, contains=null, notContains=null]. Consider exposing JMeter plugins via META-INF/services, and add JMeter-Skip-Class-Scanning=true manifest attribute so JMeter can skip classfile scanning
+2026-01-22 12:09:42,092 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:09:42,095 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:09:42,101 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:09:42,132 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:09:42,132 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:09:42,133 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:09:42,133 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:09:42,134 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:09:42,134 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:09:42,134 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:09:52,107 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:09:52,110 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:09:52,112 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:09:52,113 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:10:24,684 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:10:24,685 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:10:24,687 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:10:24,715 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:10:24,715 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:10:24,715 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:10:24,715 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:10:24,716 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:10:24,716 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:10:24,717 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:10:32,749 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:10:32,749 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:10:32,751 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:10:32,751 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:11:11,497 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:11:11,501 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:11:11,503 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:11:11,534 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:11:11,534 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:11:11,534 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:11:11,535 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:11:11,536 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:11:11,536 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:11:11,537 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:11:21,887 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:11:21,888 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:11:21,893 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:11:21,894 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:11:37,166 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:11:37,167 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:11:37,169 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:11:37,197 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:11:37,197 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:11:37,197 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:11:37,197 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:11:37,198 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:11:37,198 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:11:37,199 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:11:46,105 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:11:46,107 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:11:46,110 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:11:46,112 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:12:12,992 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:12:12,994 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:12:12,996 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:12:13,040 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:12:13,040 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:12:13,040 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:12:13,040 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:12:13,041 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:12:13,041 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:12:13,042 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:12:24,403 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:12:24,404 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:12:24,406 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:12:24,407 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)
+2026-01-22 12:13:14,184 INFO o.a.j.s.FileServer: Set new base='/Users/DA20449675/Downloads/apache-jmeter-5.6.3/bin'
+2026-01-22 12:34:59,874 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-01-22 12:34:59,876 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-01-22 12:34:59,877 INFO o.a.j.g.u.JMeterMenuBar: setRunning(true, *local*)
+2026-01-22 12:34:59,929 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group
+2026-01-22 12:34:59,930 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group.
+2026-01-22 12:34:59,930 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-01-22 12:34:59,930 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2026-01-22 12:34:59,931 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-01-22 12:34:59,931 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-01-22 12:34:59,931 INFO o.a.j.t.JMeterThread: Thread started: Thread Group 1-1
+2026-01-22 12:35:10,534 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group 1-1
+2026-01-22 12:35:10,536 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group 1-1
+2026-01-22 12:35:10,540 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-01-22 12:35:10,541 INFO o.a.j.g.u.JMeterMenuBar: setRunning(false, *local*)

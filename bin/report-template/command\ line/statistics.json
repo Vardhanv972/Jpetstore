@@ -1,0 +1,50 @@
+{
+  "Debug Sampler" : {
+    "transaction" : "Debug Sampler",
+    "sampleCount" : 100,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 0.21,
+    "medianResTime" : 0.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 1.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 1.0,
+    "throughput" : 7.689941556444171,
+    "receivedKBytesPerSec" : 2.1244965491387267,
+    "sentKBytesPerSec" : 0.0
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 199,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 250.48743718592965,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 932.0,
+    "pct1ResTime" : 554.0,
+    "pct2ResTime" : 609.0,
+    "pct3ResTime" : 721.0,
+    "throughput" : 15.20128332442136,
+    "receivedKBytesPerSec" : 37.24178646111833,
+    "sentKBytesPerSec" : 0.8788391117943626
+  },
+  "HTTP Request" : {
+    "transaction" : "HTTP Request",
+    "sampleCount" : 99,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 503.29292929292944,
+    "medianResTime" : 474.0,
+    "minResTime" : 436.0,
+    "maxResTime" : 932.0,
+    "pct1ResTime" : 609.0,
+    "pct2ResTime" : 670.0,
+    "pct3ResTime" : 932.0,
+    "throughput" : 7.563025210084033,
+    "receivedKBytesPerSec" : 35.13409269957983,
+    "sentKBytesPerSec" : 0.87890625
+  }
+}
